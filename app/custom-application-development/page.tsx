@@ -1,3 +1,4 @@
+import { getSiteUrl } from "@/lib/site";
 import { CustomDevelopment } from "@/components/CustomDevelopment";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { RelatedReading } from "@/components/RelatedReading";
@@ -14,7 +15,7 @@ import { customDevelopmentFaq } from "@/lib/faqs";
 const canonicalPath = "/custom-application-development/";
 
 // High-Intent Search Query Meta Title (≤60 chars)
-const title = "Custom Software Development in Chennai | SoftClinch";
+const title = "Custom Software Development Company in Chennai | SoftClinch";
 
 // High-Intent Search Query Meta Description (≤155 chars)
 const description =
@@ -90,7 +91,7 @@ export default function CustomDevelopmentPage() {
             title,
             description,
             keywords: highIntentKeywords,
-            image: "https://softclinch.com/custom_app_dev_hero.webp",
+            image: `${getSiteUrl()}/custom_app_dev_hero.webp`,
           }),
           serviceJsonLd({
             canonicalPath,
@@ -117,7 +118,7 @@ export default function CustomDevelopmentPage() {
               priceCurrency: "INR",
               description: "Free custom software consultation and requirement analysis",
               availability: "https://schema.org/InStock",
-              url: `https://softclinch.com${canonicalPath}`,
+              url: `${getSiteUrl()}${canonicalPath}`,
             },
             hasOfferCatalog: {
               "@type": "OfferCatalog",

@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, webpageJsonLd } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
-const title = "About SoftClinch | Enterprise SAP & Tech Consulting";
+const title = "About SoftClinch | SAP & Software Consultants in Chennai";
 const description =
   "Learn how SoftClinch delivers SAP consulting, custom software & automation from Ashok Nagar, Chennai. Meet our experienced leadership team.";
 

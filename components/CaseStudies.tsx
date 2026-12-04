@@ -53,7 +53,7 @@ const CASE_STUDIES: CaseStudy[] = [
     highlights: [
       "Completed multi-plant dry runs before production cutover weekend.",
       "Configured SAP Fiori analytical apps for executive supply chain dashboards.",
-      "Delivered 6 weeks of dedicated hypercare support with 100% SLA compliance.",
+      "Delivered 6 weeks of dedicated hypercare support under agreed SLAs.",
     ],
   },
   {

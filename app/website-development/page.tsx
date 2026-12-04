@@ -5,7 +5,7 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib
 import { buildMetadata } from "@/lib/seo";
 
 const canonicalPath = "/website-development/";
-const title = "Website Development Company in Chennai & India | SoftClinch";
+const title = "Website Development Company in Chennai | SoftClinch";
 const description =
   "SEO-ready business websites and WooCommerce stores, built by a Chennai team for businesses across India. Chat on WhatsApp for a quick quote.";
 
@@ -73,16 +73,23 @@ const websiteFaq = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Web Development Company in Chennai | Next.js Experts",
-  description:
-    "Get high-speed, SEO-optimized business websites and web platforms in Chennai. Drive leads with modern Next.js architecture. Book a free quote.",
+  title,
+  description,
   ogTitle: "High-Performance Business Web Development | Chennai",
   ogDescription:
     "Fast, mobile-first business websites engineered for top Core Web Vitals, Google search visibility and lead conversion. Get in touch with us.",
-  twitterTitle: "Web Development Company in Chennai | Next.js Experts",
+  twitterTitle: title,
   twitterDescription:
     "Modern, high-converting business websites engineered with Next.js and SEO in Chennai.",
   canonicalPath,
+  keywords: [
+    "website development company Chennai",
+    "web development company Chennai",
+    "website design Chennai",
+    "ecommerce website development",
+    "WooCommerce development",
+    "Next.js development",
+  ],
 });
 
 export default function WebsiteDevelopmentPage() {

@@ -4,7 +4,7 @@ import { breadcrumbJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { CustomCommerceLanding } from "@/components/CustomCommerceLanding";
 import { RelatedReading } from "@/components/RelatedReading";
 
-const title = "Custom Ecommerce Development in Chennai | SoftClinch";
+const title = "Custom Ecommerce Development Company in Chennai | SoftClinch";
 const description =
   "Scale your online store with custom eCommerce development in Chennai. High-converting checkout, ERP sync & headless speed. Get a store audit.";
 

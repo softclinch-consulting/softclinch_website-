@@ -3,9 +3,9 @@ import { Home } from "@/components/Home";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
-const homeTitle = "SAP Consulting & AMS in Chennai | S/4HANA Experts - SoftClinch";
+const homeTitle = "SAP Consulting & AMS Support in Chennai | SoftClinch";
 const homeDescription =
-  "Streamline enterprise operations with SAP consulting, S/4HANA rollouts & 24x7 AMS in Chennai. Get SLA-backed support. Request a free assessment.";
+  "SAP consulting, S/4HANA rollouts & 24x7 AMS support in Chennai, plus custom software and WhatsApp automation. Request a free assessment.";
 
 export const metadata = buildMetadata({
   title: homeTitle,
@@ -17,6 +17,15 @@ export const metadata = buildMetadata({
   twitterDescription:
     "Enterprise SAP S/4HANA consulting, SLA-driven AMS support & custom software systems in Chennai from SoftClinch.",
   canonicalPath: "/",
+  keywords: [
+    "SAP consulting Chennai",
+    "SAP AMS support Chennai",
+    "S/4HANA implementation",
+    "SAP S/4HANA migration",
+    "custom software development Chennai",
+    "WhatsApp Business API Chennai",
+    "SoftClinch",
+  ],
 });
 
 const homepageFaqs = [

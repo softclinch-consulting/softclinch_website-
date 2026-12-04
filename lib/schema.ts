@@ -5,12 +5,12 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": ["Organization", "ProfessionalService"],
-    "@id": "https://softclinch.com/#organization",
+    "@id": `${getSiteUrl()}/#organization`,
     name: "SoftClinch Consulting Services Pvt. Ltd.",
     alternateName: "SoftClinch",
-    url: "https://softclinch.com/",
-    logo: "https://softclinch.com/logo.png",
-    image: "https://softclinch.com/logo.png",
+    url: `${getSiteUrl()}/`,
+    logo: `${getSiteUrl()}/logo.png`,
+    image: `${getSiteUrl()}/logo.png`,
     email: "info@softclinch.com",
     telephone: "+91 94456 79878",
     priceRange: "₹₹",
@@ -68,7 +68,7 @@ export function websiteJsonLd() {
     name: SITE_NAME,
     alternateName: ["SoftClinch", "SoftClinch Consulting", "SoftClinch IT Services"],
     inLanguage: "en-IN",
-    publisher: { "@id": "https://softclinch.com/#organization" },
+    publisher: { "@id": `${getSiteUrl()}/#organization` },
   };
 }
 
@@ -97,7 +97,7 @@ export function webpageJsonLd({
     ...(image ? { primaryImageOfPage: image } : {}),
     inLanguage: "en-IN",
     isPartOf: { "@id": `${siteUrl}/#website` },
-    about: { "@id": "https://softclinch.com/#organization" },
+    about: { "@id": `${getSiteUrl()}/#organization` },
   };
 }
 
@@ -138,7 +138,7 @@ export function serviceJsonLd({
     "@id": `${siteUrl}${canonicalPath}#service`,
     name,
     description,
-    provider: { "@id": "https://softclinch.com/#organization" },
+    provider: { "@id": `${getSiteUrl()}/#organization` },
     ...(serviceType ? { serviceType } : {}),
     areaServed: areas,
     url: `${siteUrl}${canonicalPath}`,
@@ -262,10 +262,10 @@ export function blogPostingJsonLd({
           url: `${siteUrl}/about/`,
         }
       : {
-          "@id": "https://softclinch.com/#organization",
+          "@id": `${getSiteUrl()}/#organization`,
         },
     publisher: {
-      "@id": "https://softclinch.com/#organization",
+      "@id": `${getSiteUrl()}/#organization`,
     },
     mainEntityOfPage: {
       "@type": "WebPage",

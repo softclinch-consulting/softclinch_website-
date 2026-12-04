@@ -6,9 +6,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib
 import { whatsappAutomationFaq } from "@/lib/faqs";
 
 const canonicalPath = "/inaiwazhi-whatsapp-automation";
-const title = "WhatsApp Business API Automation in Chennai – Inaiwazhi";
+const title = "WhatsApp Business API Provider in Chennai | Inaiwazhi";
 const description =
-  "Automate lead qualification, alerts & support in Chennai with Meta Cloud WhatsApp API. Zero ban risk & CRM sync. Request your live demo now.";
+  "Official WhatsApp Business API provider in Chennai. Automate lead qualification, alerts & support with Meta Cloud API and CRM sync. Book a demo.";
 
 export const metadata = buildMetadata({
   title,
@@ -20,6 +20,14 @@ export const metadata = buildMetadata({
   twitterDescription:
     "Enterprise WhatsApp Business API automation and broadcast campaigns with CRM sync in Chennai.",
   canonicalPath,
+  keywords: [
+    "WhatsApp Business API provider Chennai",
+    "WhatsApp Business API India",
+    "WhatsApp automation",
+    "WhatsApp chatbot for business",
+    "Meta Cloud API",
+    "Inaiwazhi",
+  ],
 });
 
 export default function WhatsAppAutomationPage() {
