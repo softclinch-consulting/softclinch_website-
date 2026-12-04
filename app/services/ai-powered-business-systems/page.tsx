@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
 const canonicalPath = aiPoweredBusinessSystemsSeo.slug;
-const title = "AI Business Automation in Chennai | SoftClinch";
+const title = "AI Automation & AI Agent Development, Chennai | SoftClinch";
 const description =
   "Automate repetitive workflows and customer communication with custom AI agents and business systems in Chennai. Book a free AI discovery call.";
 
@@ -23,6 +23,14 @@ export const metadata = buildMetadata({
   twitterDescription:
     "Deploy custom AI agents, automated workflow pipelines & intelligent CRM systems in Chennai.",
   canonicalPath,
+  keywords: [
+    "AI automation Chennai",
+    "AI agent development",
+    "AI business automation",
+    "AI chatbot development",
+    "business process automation",
+    "CRM automation",
+  ],
 });
 
 export default function AIPoweredBusinessSystemsPage() {

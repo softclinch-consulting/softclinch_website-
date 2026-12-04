@@ -43,7 +43,7 @@ export function buildMetadata({
   const defaultOgImage = new URL(image || "/logo.png", siteUrl).toString();
 
   const resolvedOgTitle = ogTitle || pageTitle;
-  const resolvedOgDesc = ogDescription || `${pageDescription} Connect with SoftClinch specialists in Chennai.`;
+  const resolvedOgDesc = ogDescription || pageDescription;
   const resolvedTwitterTitle = twitterTitle || pageTitle;
   const resolvedTwitterDesc = twitterDescription || pageDescription;
 
@@ -51,6 +51,7 @@ export function buildMetadata({
     metadataBase: new URL(siteUrl),
     title: pageTitle,
     description: pageDescription,
+    ...(keywords && keywords.length > 0 ? { keywords } : {}),
     alternates: { canonical: canonicalUrl },
     robots: robots ?? (noIndex ? { index: false, follow: false } : { index: true, follow: true }),
     openGraph: {

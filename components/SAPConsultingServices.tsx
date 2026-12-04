@@ -183,7 +183,7 @@ export const SAPConsultingServices = () => {
       subTitle: "KPI Focus",
       bullets: [
         "Incident Resolution Time: SLA adherence for ticket closure",
-        "System Uptime: Ensuring 99.9% availability",
+        "System Uptime: Ensuring high availability",
         "User Satisfaction: Regular feedback from business users",
         "Process Optimization Metrics: Reduction in order processing time, invoice accuracy"
       ],

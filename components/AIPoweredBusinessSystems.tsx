@@ -28,7 +28,7 @@ import {
 const trustMetrics = [
   { value: "10+ Years", label: "Enterprise Engineering Expertise" },
   { value: "150+ Projects", label: "Successfully Delivered" },
-  { value: "99.9% SLA", label: "Enterprise Uptime Reliability" },
+  { value: "SLA-backed", label: "Enterprise Support" },
 ];
 
 const enterpriseChallenges = [
@@ -270,7 +270,7 @@ const businessImpact = [
   { value: "40% Lower TCO", label: "Compared to Multiple SaaS Tools" },
   { value: "10x Scalability", label: "Without Major Re-Architecture" },
   { value: "85%+ Adoption", label: "Improved User Adoption" },
-  { value: "99.9% Uptime", label: "Enterprise Reliability" },
+  { value: "SLA-backed", label: "Enterprise Reliability" },
   { value: "25%+ Revenue Growth", label: "Through Automation & Optimization" },
 ];
 

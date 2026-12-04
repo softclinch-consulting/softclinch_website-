@@ -11,9 +11,9 @@ import {
 import { sapAmsFaq } from "@/lib/faqs";
 
 const canonicalPath = "/sap-ams-support";
-const title = "SAP AMS Support in Chennai | SLA-Based 24x7 – SoftClinch";
+const title = "SAP AMS Support Services in Chennai & India | SoftClinch";
 const description =
-  "Ensure 99.9% SAP uptime with SLA-based AMS support in Chennai. Incident resolution, enhancements & L1-L4 support. Contact our AMS head today.";
+  "SLA-based SAP AMS support in Chennai for S/4HANA & ECC: incident resolution, enhancements and L1-L4 support. Talk to our AMS lead today.";
 
 export const metadata = buildMetadata({
   title,
@@ -21,10 +21,19 @@ export const metadata = buildMetadata({
   ogTitle: "24x7 SAP AMS Support Services in Chennai | SoftClinch",
   ogDescription:
     "Enterprise SAP AMS support in Chennai with guaranteed SLA response times, functional monitoring & user training. Schedule your AMS review.",
-  twitterTitle: "SAP AMS Support in Chennai | SLA-Based 24x7 – SoftClinch",
+  twitterTitle: "SAP AMS Support Services in Chennai & India | SoftClinch",
   twitterDescription:
     "24x7 SLA-backed SAP AMS support, incident management & ECC/S4HANA enhancements in Chennai.",
   canonicalPath,
+  keywords: [
+    "SAP AMS support Chennai",
+    "SAP AMS services India",
+    "SAP application management services",
+    "SAP support partner Chennai",
+    "S/4HANA support",
+    "SAP ECC support",
+    "SAP L1 L2 L3 support",
+  ],
 });
 
 export default function SAPAmsSupportPage() {

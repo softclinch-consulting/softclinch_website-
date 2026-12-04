@@ -323,7 +323,7 @@ export const WhatsAppAutomation = () => {
                 Enterprise WhatsApp Automation & Business Communication
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-slate-900 mb-6 leading-tight">
-                Inaiwazhi: Enterprise WhatsApp &amp; Workflow Automation Platform
+                Inaiwazhi: WhatsApp Business API &amp; Automation Platform
               </h1>
               <p className="text-lg sm:text-xl text-slate-600 mb-8 leading-relaxed">
                 SoftClinch provides the Inaiwazhi WhatsApp automation platform from Chennai, built on the official Meta WhatsApp Business API. We deliver automated customer support, broadcast marketing, ERP/CRM event triggers, and conversational chatbots for businesses across India that need reliable, high-volume customer communication without manual messaging delays.
@@ -352,7 +352,7 @@ export const WhatsAppAutomation = () => {
                 </Link>
               </div>
               <p className="mt-8 max-w-2xl text-xs sm:text-sm leading-6 text-slate-500">
-                Official Meta Cloud API endpoint · Zero ban risk architecture · Enterprise SAP &amp; CRM webhook integrations.
+                Official Meta Cloud API · Built to Meta messaging policies · Enterprise SAP &amp; CRM webhook integrations.
               </p>
             </div>
 

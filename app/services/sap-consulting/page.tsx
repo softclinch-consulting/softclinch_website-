@@ -7,7 +7,7 @@ import { SITE_NAME } from "@/lib/site";
 import { sapConsultingFaq } from "@/lib/faqs";
 
 const canonicalPath = "/services/sap-consulting";
-const title = "SAP Consulting in Chennai | S/4HANA Implementation";
+const title = "SAP S/4HANA Consulting in Chennai | SoftClinch";
 const description =
   "Scale enterprise efficiency with SAP S/4HANA implementation, global rollouts & ECC migrations in Chennai. Accelerate ROI—consult our SAP team.";
 

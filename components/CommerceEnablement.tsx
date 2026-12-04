@@ -1151,7 +1151,7 @@ export function CommerceEnablement() {
                 <span className="bg-gradient-to-r from-brand-terracotta to-[#C24E3A] bg-clip-text text-transparent underline decoration-brand-terracotta/30 underline-offset-8">
                   Fix The Gaps
                 </span>{" "}
-                Blocking Your Ecommerce Growth
+                Blocking Your Ecommerce Growth: eCommerce Consulting in Chennai
               </motion.h1>
 
               {/* SMOOTH ANIMATED SUBTITLE */}

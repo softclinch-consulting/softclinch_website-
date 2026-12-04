@@ -18,6 +18,14 @@ export const metadata = buildMetadata({
   twitterDescription:
     "End-to-end enterprise IT: SAP consulting, custom software, WhatsApp automation & digital marketing in Chennai.",
   canonicalPath: "/services",
+  keywords: [
+    "IT services Chennai",
+    "SAP services Chennai",
+    "SAP consulting and AMS",
+    "custom software development",
+    "WhatsApp automation",
+    "digital marketing Chennai",
+  ],
 });
 
 const servicesFaq = [

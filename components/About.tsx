@@ -458,7 +458,7 @@ export const About = () => {
           {/* Right: Heading + Description */}
           <div className="space-y-6">
             <h1 className="text-5xl lg:text-6xl font-display font-bold text-slate-900 leading-tight">
-              Engineering Digital Systems with Strategic Precision
+              SAP &amp; Software Consultants in Chennai, Engineering with Strategic Precision
             </h1>
             <p className="text-xl text-slate-600 leading-relaxed">
               SoftClinch Consulting Services is an engineering-led technology consulting firm. We don't just advise; we build. Our foundation is built on the belief that enterprise technology should be robust, scalable, and seamlessly integrated.
@@ -552,7 +552,7 @@ export const About = () => {
                 {[
                   { value: '150+', label: 'Projects Delivered', border: 'border-brand-navy' },
                   { value: '10+', label: 'Years of Engineering Excellence', border: 'border-[#A23B2A]' },
-                  { value: '99.9%', label: 'Platform Uptime Guaranteed', border: 'border-brand-navy' },
+                  { value: '24x7', label: 'Monitoring & Support', border: 'border-brand-navy' },
                 ].map((s, i) => (
                   <div key={i} className={`flex items-center gap-6 p-6 bg-slate-50 rounded-2xl border-l-4 ${s.border} hover:bg-white hover:shadow-md transition-all duration-300`}>
                     <span className="font-display font-black text-4xl text-slate-900 w-24 flex-shrink-0">{s.value}</span>

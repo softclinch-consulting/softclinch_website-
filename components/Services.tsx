@@ -283,7 +283,7 @@ export const Services = () => {
             <h1 className="text-6xl lg:text-7xl font-display font-bold text-slate-900 mb-8 leading-tight">
               Enterprise Consulting &<br />
               <span className="bg-gradient-to-r from-brand-navy to-brand-terracotta bg-clip-text text-transparent">
-                Engineering Services
+                Engineering Services in Chennai
               </span>
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed">

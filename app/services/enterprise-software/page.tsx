@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
 const canonicalPath = "/services/enterprise-software";
-const title = "Enterprise Software Development in Chennai – SoftClinch";
+const title = "Enterprise Software Development in Chennai | SoftClinch";
 const description =
   "Modernize legacy infrastructure with scalable enterprise software in Chennai. Cloud-native architectures & ERP integrations. Talk to our team.";
 
@@ -42,6 +42,14 @@ export const metadata = buildMetadata({
   twitterDescription:
     "Modernize enterprise infrastructure with custom software and cloud systems in Chennai.",
   canonicalPath,
+  keywords: [
+    "enterprise software development Chennai",
+    "enterprise application development",
+    "ERP integration",
+    "legacy system modernization",
+    "SaaS development",
+    "cloud-native applications",
+  ],
 });
 
 export default function EnterpriseSoftwarePage() {
