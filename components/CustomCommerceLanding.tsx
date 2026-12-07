@@ -11,7 +11,7 @@ const solutions = [
     id: "build",
     label: "BUILD",
     title: "New storefront that scales with your ambition",
-    image: assetPath("/images/04-custom-ecommerce-platform.png"),
+    image: assetPath("/images/04-custom-ecommerce-platform.webp"),
     description:
       "From concept to launch, we design a commerce experience that matches your products, customers, and growth plans.",
   },
@@ -19,7 +19,7 @@ const solutions = [
     id: "improve",
     label: "IMPROVE",
     title: "Upgrade the store you already have",
-    image: assetPath("/images/05-platform-upgrade.png"),
+    image: assetPath("/images/05-platform-upgrade.webp"),
     description:
       "We remove bottlenecks, improve speed, strengthen UX, and fix the weak spots that slow down revenue growth.",
   },
@@ -27,7 +27,7 @@ const solutions = [
     id: "connect",
     label: "CONNECT",
     title: "Link your customer journey to the business backend",
-    image: assetPath("/images/08-integrations.png"),
+    image: assetPath("/images/08-integrations.webp"),
     description:
       "ERP, CRM, inventory, payment, shipping, and support systems are integrated so the operation runs cleanly end to end.",
   },
@@ -35,7 +35,7 @@ const solutions = [
     id: "automate",
     label: "AUTOMATE",
     title: "Turn WhatsApp and repetitive work into a system",
-    image: assetPath("/images/06-whatsapp-automation.png"),
+    image: assetPath("/images/06-whatsapp-automation.webp"),
     description:
       "We automate order communication, support flows, lead follow-up, and notifications without creating operational chaos.",
   },
@@ -43,7 +43,7 @@ const solutions = [
     id: "ai",
     label: "ADD AI",
     title: "Use AI where it creates real business value",
-    image: assetPath("/images/07-ai-powered-commerce.png"),
+    image: assetPath("/images/07-ai-powered-commerce.webp"),
     description:
       "We improve product discovery, customer support, recommendations, and the repetitive tasks that eat away team time.",
   },
@@ -104,12 +104,12 @@ const processSteps = [
 ] as const;
 
 const industries = [
-  { name: "D2C", image: assetPath("/images/11-d2c-commerce.png") },
-  { name: "RETAIL", image: assetPath("/images/12-retail-commerce.png") },
-  { name: "WHOLESALE", image: assetPath("/images/13-wholesale-commerce.png") },
-  { name: "B2B", image: assetPath("/images/14-b2b-commerce.png") },
-  { name: "MANUFACTURING", image: assetPath("/images/15-manufacturing-commerce.png") },
-  { name: "DISTRIBUTION", image: assetPath("/images/16-distribution-commerce.png") },
+  { name: "D2C", image: assetPath("/images/11-d2c-commerce.webp") },
+  { name: "RETAIL", image: assetPath("/images/12-retail-commerce.webp") },
+  { name: "WHOLESALE", image: assetPath("/images/13-wholesale-commerce.webp") },
+  { name: "B2B", image: assetPath("/images/14-b2b-commerce.webp") },
+  { name: "MANUFACTURING", image: assetPath("/images/15-manufacturing-commerce.webp") },
+  { name: "DISTRIBUTION", image: assetPath("/images/16-distribution-commerce.webp") },
 ] as const;
 
 function SectionBadge({ children }: { children: string }) {
@@ -184,7 +184,7 @@ export function CustomCommerceLanding() {
           </div>
 
           <img
-            src={assetPath("/images/commerce-custom-hero.jpeg")}
+            src={assetPath("/images/commerce-custom-hero.webp")}
             alt="Connected eCommerce platform across storefront, customer communication, fulfillment, and AI"
             className="h-auto w-full rounded-[28px] border border-[#dcebe2] bg-white object-cover shadow-[0_24px_60px_rgba(30,52,42,0.10)]"
           />
@@ -213,7 +213,7 @@ export function CustomCommerceLanding() {
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rounded-[32px] border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <img
-              src={assetPath("/images/02-problem-disconnected-systems.png")}
+              src={assetPath("/images/02-problem-disconnected-systems.webp")}
               alt="Disconnected commerce systems creating operational friction"
               className="mb-6 h-auto w-full rounded-2xl border border-slate-200 object-cover"
             />
@@ -269,7 +269,7 @@ export function CustomCommerceLanding() {
 
           <div className="mt-12 rounded-[32px] border border-blue-200 bg-white p-6 sm:p-8">
             <img
-              src={assetPath("/images/03-reframe-transformation.png")}
+              src={assetPath("/images/03-reframe-transformation.webp")}
               alt="Commerce transformation from disconnected tools to a connected system"
               className="mb-6 h-auto w-full rounded-2xl border border-blue-100 object-cover"
             />
@@ -337,9 +337,9 @@ export function CustomCommerceLanding() {
               </div>
               <div className="grid gap-3 sm:grid-cols-3">
                 {[
-                  { name: "Trail Runner X", price: "₹4,299", image: assetPath("/images/04-custom-ecommerce-platform.png") },
-                  { name: "Speed Boost V2", price: "₹3,499", image: assetPath("/images/05-platform-upgrade.png") },
-                  { name: "Urban Stride", price: "₹2,899", image: assetPath("/images/08-integrations.png") },
+                  { name: "Trail Runner X", price: "₹4,299", image: assetPath("/images/04-custom-ecommerce-platform.webp") },
+                  { name: "Speed Boost V2", price: "₹3,499", image: assetPath("/images/05-platform-upgrade.webp") },
+                  { name: "Urban Stride", price: "₹2,899", image: assetPath("/images/08-integrations.webp") },
                 ].map((product) => (
                   <div key={product.name} className="overflow-hidden rounded-2xl border border-blue-100 bg-blue-50">
                     <div className="aspect-[4/4.2] overflow-hidden bg-slate-100">
@@ -367,7 +367,7 @@ export function CustomCommerceLanding() {
 
           <div className="relative overflow-hidden rounded-[34px] border border-blue-200 bg-white p-8 sm:p-10">
             <img
-              src={assetPath("/images/09-automation.png")}
+              src={assetPath("/images/09-automation.webp")}
               alt="Commerce automation connecting orders, inventory, payment, and delivery"
               className="relative mb-8 h-auto w-full rounded-2xl border border-blue-100 object-cover"
             />
@@ -437,7 +437,7 @@ export function CustomCommerceLanding() {
           <div className="mt-10 grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
             <div className="rounded-[30px] border border-blue-200 bg-white p-6">
               <img
-                src={assetPath("/images/06-whatsapp-automation.png")}
+                src={assetPath("/images/06-whatsapp-automation.webp")}
                 alt="WhatsApp order support connected to commerce operations"
                 className="mb-5 h-48 w-full rounded-2xl border border-blue-100 object-cover"
               />
@@ -474,7 +474,7 @@ export function CustomCommerceLanding() {
 
           <div className="rounded-[32px] border border-slate-200 bg-white p-6">
             <img
-              src={assetPath("/images/07-ai-powered-commerce.png")}
+              src={assetPath("/images/07-ai-powered-commerce.webp")}
               alt="AI-powered product recommendation in a commerce experience"
               className="mb-5 h-48 w-full rounded-2xl border border-blue-100 object-cover"
             />
@@ -544,7 +544,7 @@ export function CustomCommerceLanding() {
           </div>
           <div className="rounded-[30px] border border-blue-200 bg-blue-50 p-8">
             <img
-              src={assetPath("/images/10-seasonal-scale.png")}
+              src={assetPath("/images/10-seasonal-scale.webp")}
               alt="Commerce system scaling for seasonal order volume"
               className="mb-6 h-auto w-full rounded-2xl border border-blue-100 object-cover"
             />
@@ -594,7 +594,7 @@ export function CustomCommerceLanding() {
             ))}
           </div>
           <img
-            src={assetPath("/images/18-process.png")}
+            src={assetPath("/images/18-process.webp")}
             alt="SoftClinch commerce development process"
             className="mt-8 h-auto w-full rounded-[28px] border border-blue-100 object-cover"
           />
@@ -618,7 +618,7 @@ export function CustomCommerceLanding() {
 
           <div className="rounded-[32px] border border-blue-200 bg-blue-50 p-6 sm:p-8">
             <img
-              src={assetPath("/images/19-why-softclinch.png")}
+              src={assetPath("/images/19-why-softclinch.webp")}
               alt="SoftClinch commerce engineering team and capabilities"
               className="mb-6 h-auto w-full rounded-2xl border border-blue-100 object-cover"
             />
@@ -658,7 +658,7 @@ export function CustomCommerceLanding() {
           <p className="mt-6 text-xl text-slate-600">We help growing businesses in Chennai, Tamil Nadu and across India build better eCommerce systems.</p>
         </div>
         <img
-          src={assetPath("/images/20-chennai-tamil-nadu.png")}
+          src={assetPath("/images/20-chennai-tamil-nadu.webp")}
           alt="Commerce engineering for businesses in Chennai and Tamil Nadu"
           className="mt-10 h-auto w-full rounded-[28px] border border-blue-100 object-cover"
         />
@@ -692,7 +692,7 @@ export function CustomCommerceLanding() {
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-[34px] border border-blue-200 bg-[radial-gradient(circle_at_20%_10%,rgba(59,130,246,0.16),transparent_30%),linear-gradient(180deg,#eff6ff,#dbeafe)] p-8 sm:p-10 lg:p-12">
           <img
-            src={assetPath("/images/21-final-cta-complete-ecosystem.png")}
+            src={assetPath("/images/21-final-cta-complete-ecosystem.webp")}
             alt="Complete commerce ecosystem ready to scale"
             className="mb-8 h-auto w-full rounded-2xl border border-blue-100 object-cover"
           />

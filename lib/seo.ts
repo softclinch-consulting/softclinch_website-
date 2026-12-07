@@ -40,7 +40,7 @@ export function buildMetadata({
   const pageTitle = title ?? DEFAULT_TITLE;
   const pageDescription = description ?? DEFAULT_DESCRIPTION;
   const canonicalUrl = buildCanonicalUrl(canonicalPath, siteUrl);
-  const defaultOgImage = new URL(image || "/logo.png", siteUrl).toString();
+  const defaultOgImage = new URL(image || "/og-default.jpg", siteUrl).toString();
 
   const resolvedOgTitle = ogTitle || pageTitle;
   const resolvedOgDesc = ogDescription || pageDescription;
@@ -51,7 +51,7 @@ export function buildMetadata({
     metadataBase: new URL(siteUrl),
     title: pageTitle,
     description: pageDescription,
-    ...(keywords && keywords.length > 0 ? { keywords } : {}),
+    // Meta keywords are ignored by Google; the `keywords` param is kept for page code but no longer output.
     alternates: { canonical: canonicalUrl },
     robots: robots ?? (noIndex ? { index: false, follow: false } : { index: true, follow: true }),
     openGraph: {
@@ -63,6 +63,8 @@ export function buildMetadata({
       images: [
         {
           url: defaultOgImage,
+          width: 1200,
+          height: 630,
         },
       ],
     },

@@ -3,14 +3,14 @@ import { Home } from "@/components/Home";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
-const homeTitle = "SAP Consulting & AMS Support in Chennai | SoftClinch";
+const homeTitle = "SAP Consulting Services & AMS Support | SoftClinch Chennai";
 const homeDescription =
-  "SAP consulting, S/4HANA rollouts & 24x7 AMS support in Chennai, plus custom software and WhatsApp automation. Request a free assessment.";
+  "SAP consulting services, S/4HANA implementation and SLA-based SAP AMS support from Chennai for companies across India. Book a free SAP assessment.";
 
 export const metadata = buildMetadata({
   title: homeTitle,
   description: homeDescription,
-  ogTitle: "SAP Consulting & 24x7 AMS Support in Chennai | SoftClinch",
+  ogTitle: homeTitle,
   ogDescription:
     "Partner with SoftClinch for SAP S/4HANA implementation, AMS support, workflow automation & enterprise tech in Chennai. Book your consultation.",
   twitterTitle: homeTitle,

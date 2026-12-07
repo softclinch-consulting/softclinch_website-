@@ -46,7 +46,7 @@ export const SAPConsulting = ({ faqs = sapAmsFaq }: { faqs?: FaqItem[] }) => {
                 transition={{ delay: 0.2 }}
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.12] mb-6 tracking-tight font-display"
               >
-                SAP AMS Support in Chennai &amp; India
+                SAP AMS Support &amp; Application Management Services
               </motion.h1>
 
               <motion.p
@@ -55,7 +55,7 @@ export const SAPConsulting = ({ faqs = sapAmsFaq }: { faqs?: FaqItem[] }) => {
                 transition={{ delay: 0.3 }}
                 className="text-lg text-slate-600 mb-10 leading-relaxed font-medium"
               >
-                SoftClinch provides SLA-based SAP AMS support for S/4HANA and ECC from its Chennai engineering team. We handle incident management, functional enhancements, and continuous optimization for mid-size enterprises across India and globally.
+                SoftClinch is an outsourced SAP AMS partner: our Chennai team runs SLA-based SAP support services for S/4HANA and ECC as your external support desk, not as staff placed in your team. We handle incident management, functional enhancements, and continuous optimization for mid-size enterprises across India and globally.
               </motion.p>
 
               <motion.div
@@ -91,7 +91,7 @@ export const SAPConsulting = ({ faqs = sapAmsFaq }: { faqs?: FaqItem[] }) => {
               {/* Floating tech badges */}
               <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 px-4 py-2.5 rounded-2xl shadow-lg flex items-center gap-2 absolute -top-5 -left-8 z-20 text-xs font-bold text-brand-navy">
                 <Sliders className="w-4.5 h-4.5 text-brand-terracotta animate-spin" style={{ animationDuration: '6s' }} />
-                <span>{"{{ENTERPRISE_SYSTEM_UPTIME_SLA}} Uptime SLA"}</span>
+                <span>SLA-Based P1–P4 Support</span>
               </div>
 
               <div className="bg-brand-terracotta border border-brand-terracotta px-4 py-2.5 rounded-2xl shadow-lg flex items-center gap-2 absolute -bottom-5 -right-8 z-20 text-xs font-bold text-white">
@@ -152,52 +152,7 @@ export const SAPConsulting = ({ faqs = sapAmsFaq }: { faqs?: FaqItem[] }) => {
 
       <SAPAModelSections />
 
-      {/* Case Study Proof Section */}
-      <section className="py-20 bg-white border-t border-slate-200/80">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-8">
-          <div className="text-center mb-12">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-navy/5 text-brand-navy text-xs font-bold uppercase tracking-widest mb-3">
-              Proven Delivery
-            </span>
-            <h2 className="text-3xl font-display font-bold text-slate-900">
-              Enterprise SAP AMS Case Study
-            </h2>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-3xl p-8 sm:p-12 max-w-4xl mx-auto shadow-sm">
-            <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-200">
-              <div>
-                <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Industry</span>
-                <span className="text-lg font-bold text-brand-navy">{"{{CASE_STUDY_CLIENT_INDUSTRY}}"}</span>
-              </div>
-              <div>
-                <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Scope</span>
-                <span className="text-base font-semibold text-slate-700">{"{{CASE_STUDY_ERP_SCOPE}}"}</span>
-              </div>
-              <div>
-                <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Uptime SLA</span>
-                <span className="text-lg font-bold text-emerald-600">{"{{CASE_STUDY_RESULT}}"}</span>
-              </div>
-            </div>
-            <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              {"{{CASE_STUDY_SUMMARY}}"}
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
-              <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                <div className="text-2xl font-bold text-brand-navy mb-1">{"{{CASE_STUDY_METRIC_1}}"}</div>
-                <div className="text-xs text-slate-500">Incident Resolution Time</div>
-              </div>
-              <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                <div className="text-2xl font-bold text-brand-navy mb-1">{"{{CASE_STUDY_METRIC_2}}"}</div>
-                <div className="text-xs text-slate-500">System Availability SLA</div>
-              </div>
-              <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                <div className="text-2xl font-bold text-brand-navy mb-1">{"{{CASE_STUDY_METRIC_3}}"}</div>
-                <div className="text-xs text-slate-500">User Ticket Backlog</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Case study removed: it shipped with unfilled {{...}} placeholders. Re-add with a real, client-approved AMS case study. */}
 
       {/* Frequently Asked Questions Section */}
       <section className="py-24 bg-slate-50 border-t border-slate-200/80">

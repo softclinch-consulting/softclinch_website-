@@ -47,7 +47,7 @@ const LP_CONFIGS: Record<string, LPConfig> = {
       "Proactive health checks, performance tuning, and patch management with zero surprise downtime.",
     ],
     proofPoints: [
-      { label: "Uptime Support Commitment", value: "{{ENTERPRISE_SYSTEM_UPTIME_SLA}}" },
+      { label: "Support Tiers Covered", value: "L1–L4" },
       { label: "Google Review Rating", value: "5.0 ★" },
       { label: "Initial Response SLA", value: "Under 15 Mins" },
       { label: "Delivery Location", value: "Ashok Nagar, Chennai" },
@@ -119,7 +119,7 @@ const DEFAULT_LP_CONFIG: LPConfig = {
     "Rapid consultation response within 2 business hours from our Ashok Nagar headquarters.",
   ],
   proofPoints: [
-    { label: "Enterprise Uptime Commitment", value: "{{ENTERPRISE_SYSTEM_UPTIME_SLA}}" },
+    { label: "SAP Experience", value: "10+ Years" },
     { label: "Google Review Rating", value: "5.0 ★" },
     { label: "Consultation SLA", value: "Within 2 Hours" },
     { label: "Office Location", value: "Ashok Nagar, Chennai" },

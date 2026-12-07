@@ -134,7 +134,7 @@ const heroSlides = [
       "✓ Internal business systems",
       "✓ Scalable software products",
     ],
-    image: "/blog/custom-application-architecture.png",
+    image: "/blog/custom-application-architecture.webp",
     imageAlt: "Custom Application Architecture and Integrations",
     imageBadge: "Connected Ecosystem & Automation",
     dial: {
@@ -174,7 +174,7 @@ const heroSlides = [
       "✓ Connect disconnected software",
       "✓ Modernize legacy applications",
     ],
-    image: "/images/05-platform-upgrade.png",
+    image: "/images/05-platform-upgrade.webp",
     imageAlt: "Platform Upgrade and Modernization",
     imageBadge: "High-Scale Cloud Platform",
     dial: {
@@ -2327,7 +2327,7 @@ export function CustomDevelopment() {
 
                 <div className="rounded-2xl overflow-hidden bg-slate-950 p-2 sm:p-3 shadow-inner">
                   <TiltImagePanel
-                    src={assetPath("/images/02-problem-disconnected-systems.png")}
+                    src={assetPath("/images/02-problem-disconnected-systems.webp")}
                     alt="Disconnected Systems and Manual Process Bottlenecks"
                     badgeText="Operational Friction"
                     className="w-full"
@@ -2675,7 +2675,7 @@ export function CustomDevelopment() {
 
             {/* 3D Visual Comparison */}
             <TiltImagePanel
-              src={assetPath("/blog/off-the-shelf-vs-custom-software.png")}
+              src={assetPath("/blog/off-the-shelf-vs-custom-software.webp")}
               alt="Off-the-shelf vs Custom Software Workflow"
               badgeText="Workflow Comparison"
               floatingLabel1={{
@@ -2809,7 +2809,7 @@ export function CustomDevelopment() {
           {/* Architecture 3D Visual Banner */}
           <div className="mt-14">
             <TiltImagePanel
-              src={assetPath("/blog/custom-application-architecture.png")}
+              src={assetPath("/blog/custom-application-architecture.webp")}
               alt="Custom Application Architecture Overview"
               badgeText="Architecture Overview"
               floatingLabel1={{
@@ -3021,7 +3021,7 @@ export function CustomDevelopment() {
 
           {/* 3D Visualized Integrations Diagram */}
           <TiltImagePanel
-            src={assetPath("/images/08-integrations.png")}
+            src={assetPath("/images/08-integrations.webp")}
             alt="Business Tool Integrations Ecosystem"
             badgeText="Unified Integration Layer"
             floatingLabel1={{
@@ -3097,7 +3097,7 @@ export function CustomDevelopment() {
 
             {/* Tamil Nadu 3D Visual Panel */}
             <TiltImagePanel
-              src={assetPath("/images/20-chennai-tamil-nadu.png")}
+              src={assetPath("/images/20-chennai-tamil-nadu.webp")}
               alt="Custom Software Development across Tamil Nadu"
               badgeText="Regional Reach"
               floatingLabel1={{
@@ -3173,7 +3173,7 @@ export function CustomDevelopment() {
 
             {/* Process Visual Diagram */}
             <TiltImagePanel
-              src={assetPath("/images/18-process.png")}
+              src={assetPath("/images/18-process.webp")}
               alt="SoftClinch Software Development Process Lifecycle"
               badgeText="7-Step Delivery Process"
             />
@@ -3272,7 +3272,7 @@ export function CustomDevelopment() {
 
           {/* Platform Upgrade 3D Visual Panel */}
           <TiltImagePanel
-            src={assetPath("/images/05-platform-upgrade.png")}
+            src={assetPath("/images/05-platform-upgrade.webp")}
             alt="Application Modernization and Platform Upgrade"
             badgeText="Upgrade Existing Systems"
             floatingLabel1={{
@@ -3302,7 +3302,7 @@ export function CustomDevelopment() {
 
             {/* Why SoftClinch Visual Infographic */}
             <TiltImagePanel
-              src={assetPath("/images/19-why-softclinch.png")}
+              src={assetPath("/images/19-why-softclinch.webp")}
               alt="Why Businesses Choose SoftClinch"
               badgeText="Value Proposition"
             />
@@ -3700,7 +3700,7 @@ export function CustomDevelopment() {
               {/* Complete Ecosystem Visual Panel */}
               <div className="mt-8">
                 <TiltImagePanel
-                  src={assetPath("/images/21-final-cta-complete-ecosystem.png")}
+                  src={assetPath("/images/21-final-cta-complete-ecosystem.webp")}
                   alt="SoftClinch Complete Software Ecosystem"
                   badgeText="End-to-End Delivery"
                 />

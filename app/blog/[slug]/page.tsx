@@ -5,6 +5,12 @@ import { blogPosts } from "@/lib/blog";
 import { breadcrumbJsonLd, blogPostingJsonLd } from "@/lib/schema";
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
 
+/** Social preview image: a 1200x630 JPG generated from the post's hero image (public/og/). */
+function ogImageForPost(image: string) {
+  const name = image.split("/").pop()?.replace(/\.[a-z]+$/i, "");
+  return name ? `/og/${name}.jpg` : undefined;
+}
+
 interface BlogPostPageProps {
   params: Promise<{
     slug: string;
@@ -28,6 +34,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
     description: post.metaDescription,
     keywords: post.keywords,
     canonicalPath: `/blog/${slug}`,
+    image: ogImageForPost(post.image),
   });
 }
 
@@ -68,7 +75,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             image: postImage,
             datePublished: post.publishedDate,
             dateModified: post.dateModified || post.publishedDate,
-            author: "SoftClinch Enterprise Architecture Team",
+            author: post.author,
           }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },

@@ -86,6 +86,16 @@ export const sapAmsFaq: FaqItem[] = [
       "SAP Application Management Services (AMS) is ongoing post-implementation support that maintains, optimizes, and manages your SAP ERP landscape. It covers incident resolution, user support, functional and technical enhancements, configuration updates, and proactive system health monitoring to ensure uninterrupted business continuity.",
   },
   {
+    question: "What do L1, L2, L3 and L4 support mean in SAP AMS?",
+    answer:
+      "L1 is first-line support: logging tickets, user how-to questions, authorisations and simple fixes. L2 is functional support from module consultants: configuration, process and master data issues. L3 is deeper technical work: ABAP debugging and fixes, interfaces, background jobs and performance. L4 usually means escalation to SAP itself through the SAP support portal for product issues, or architect-level change. Providers define these levels slightly differently, so they should be written into your SLA.",
+  },
+  {
+    question: "What is the difference between SAP AMS and SAP managed services?",
+    answer:
+      "SAP AMS covers the SAP application: incidents, change requests, enhancements and functional and technical support for your modules. SAP managed services is often used more broadly and can also include hosting, infrastructure and Basis operations. Many providers use the two terms interchangeably, so compare the written scope rather than the label.",
+  },
+  {
     question: "Which SAP versions do you support?",
     answer: "We support SAP S/4HANA and SAP ECC.",
   },

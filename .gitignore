@@ -54,3 +54,6 @@ next-env.d.ts
 
 # local raw original assets
 original-assets/
+
+# lead data and local logs must never be committed
+/data/*.ndjson

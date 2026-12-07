@@ -456,7 +456,7 @@ export function EnterpriseSoftware() {
             <ServiceMediaPanel
               title="Enterprise & Commerce Systems"
               subtitle="Scalable cloud architectures, AI automation workflows, CRM/ERP dashboards, and secure backend systems."
-              imageSrc="/enterprise_hero_illustration.png"
+              imageSrc="/enterprise_hero_illustration.webp"
               imageAlt="Enterprise & eCommerce systems preview"
               theme="light"
             />

@@ -7,14 +7,14 @@ import { SITE_NAME } from "@/lib/site";
 import { sapConsultingFaq } from "@/lib/faqs";
 
 const canonicalPath = "/services/sap-consulting";
-const title = "SAP S/4HANA Consulting in Chennai | SoftClinch";
+const title = "SAP Implementation Partner & S/4HANA Consulting | SoftClinch";
 const description =
-  "Scale enterprise efficiency with SAP S/4HANA implementation, global rollouts & ECC migrations in Chennai. Accelerate ROI—consult our SAP team.";
+  "SAP implementation partner for mid-size companies in India: S/4HANA implementation, ECC to S/4HANA migration, rollouts and integration, led from Chennai.";
 
 export const metadata = buildMetadata({
   title,
   description,
-  ogTitle: "Enterprise SAP Consulting in Chennai | SoftClinch",
+  ogTitle: title,
   ogDescription:
     "End-to-end SAP S/4HANA implementation, architecture design & ERP rollout services in Chennai. Talk to our senior SAP consulting practice.",
   twitterTitle: title,
@@ -54,8 +54,8 @@ export default function SAPConsultingPage() {
       <SAPConsultingServices />
       <RelatedReading
         slugs={[
-          "how-sap-helps-enterprises-scale-2026",
-          "enterprise-digital-transformation-strategies-2026",
+          "sap-ecc-end-of-maintenance-2027-india",
+          "sap-joule-ai-agents-s4hana-migration-ams",
         ]}
       />
     </>

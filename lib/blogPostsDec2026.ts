@@ -5,12 +5,160 @@ import type { BlogPost } from "./blog";
 
 export const DECEMBER_2026_POSTS: BlogPost[] = [
   {
+    id: "22",
+    slug: "what-is-sap-ams",
+    title: "What Is SAP AMS? Support Levels, SLAs and Pricing Models Explained",
+    excerpt:
+      "SAP AMS (Application Management Services) is the ongoing support that keeps your SAP system running after go-live. Here is what it covers, what L1 to L4 support means, how SLAs and pricing work, and how to choose or switch a partner.",
+    image: "/blog/what-is-sap-ams.webp",
+    category: "SAP",
+    author: "SoftClinch Consulting Services",
+    publishedDate: "2026-12-07",
+    readTime: 8,
+    metaTitle: "What Is SAP AMS? L1–L4 Support, SLAs & Pricing Explained",
+    metaDescription:
+      "SAP AMS explained: what application management services cover, L1–L4 support levels, P1–P4 SLAs, pricing models in India and how to switch AMS partners.",
+    keywords: [
+      "what is SAP AMS",
+      "SAP AMS",
+      "SAP application management services",
+      "SAP AMS support",
+      "SAP support services",
+      "SAP managed services",
+      "L1 L2 L3 L4 support in SAP",
+      "SAP AMS pricing",
+    ],
+    content: `# What Is SAP AMS? Support Levels, SLAs and Pricing Models Explained
+
+**By SoftClinch Consulting Services** | 8 min read
+
+![The four SAP AMS support levels, L1 to L4](/blog/what-is-sap-ams.webp)
+
+**SAP AMS (Application Management Services) is the ongoing support that keeps an SAP system working after go-live.** An AMS team resolves user issues, makes small changes, fixes defects and keeps the system aligned with how the business runs, for SAP ECC or SAP S/4HANA.
+
+Most companies buy AMS from an outside partner rather than building a full in-house SAP team, because the skills needed (finance, logistics, production, ABAP, interfaces) are hard to keep busy and hard to replace. This guide explains what AMS covers, how support levels and SLAs work, how AMS is priced, and what to check before you choose or switch a partner.
+
+## What SAP AMS Covers
+
+A typical AMS contract covers five kinds of work:
+
+- **Incident management:** something is broken or blocking users, such as an invoice that will not post or a delivery that will not save.
+- **Service requests:** routine asks such as new users, role changes, master data updates or report variants.
+- **Change requests and minor enhancements:** small configuration changes, new fields, adjusted output forms, report changes.
+- **Problem management:** finding the root cause of issues that keep coming back, so the same ticket stops reappearing.
+- **Periodic support:** month-end and year-end closing support, background job monitoring, and keeping documentation up to date.
+
+What AMS usually does **not** cover: large projects such as an S/4HANA migration, a new module rollout or a new plant go-live. Those are normally scoped as separate projects, even when the same partner delivers them. Hosting and infrastructure are also outside many AMS contracts unless you buy them as part of a wider managed service.
+
+## L1, L2, L3 and L4 Support in SAP
+
+Support work is split into levels so each ticket reaches the right skill quickly.
+
+| Level | Who handles it | Typical work |
+| --- | --- | --- |
+| **L1** | First-line support | Logging and triaging tickets, how-to questions, authorisations, simple fixes |
+| **L2** | Functional consultants | Configuration, business process and master data issues within a module (FI/CO, MM, SD, PP and others) |
+| **L3** | Technical consultants | ABAP debugging and code fixes, interfaces, background jobs, performance issues, cross-module root cause |
+| **L4** | SAP or architects | Product issues raised with SAP through the SAP support portal, or architecture-level change |
+
+Providers draw these lines slightly differently. The important thing is that your contract states which levels are included and who owns each one.
+
+## Priorities and SLAs
+
+Every ticket gets a priority, and the SLA sets a response and resolution target for each priority.
+
+| Priority | Meaning | Example |
+| --- | --- | --- |
+| **P1 – Critical** | Business stopped, no workaround | Invoicing or production posting is down for everyone |
+| **P2 – High** | Major function affected, workaround exists | One plant cannot create deliveries but can process them manually |
+| **P3 – Medium** | Limited impact | A report shows the wrong totals for one user group |
+| **P4 – Low** | Request or question | A new report variant, a how-to question |
+
+When you review an SLA, check three things: whether the clock runs in business hours or around the clock, whether targets are for **response** or for **resolution**, and how the provider reports against them each month.
+
+## How SAP AMS Is Priced
+
+There are four common pricing models:
+
+| Model | How it works | Works best when |
+| --- | --- | --- |
+| **Dedicated team (monthly retainer)** | Named consultants work on your system for a fixed monthly fee | Ticket volume is high and steady |
+| **Shared consultant pool** | A pool of consultants supports several clients; you pay for an agreed capacity | Volume varies by month and you need several module skills |
+| **Hours or ticket bucket** | You buy a block of hours or tickets and draw it down | Volume is low or unpredictable |
+| **Time and materials** | You pay for the time actually used | Short-term or one-off support |
+
+For many mid-size companies, a shared pool gives access to more module skills than one or two dedicated consultants could cover, at a lower fixed cost. The trade-off is that the provider must keep strong documentation so knowledge does not depend on one person.
+
+## Outsourced AMS vs In-House Team vs Staff Augmentation
+
+These three are often confused:
+
+- **In-house SAP team:** you hire, manage and retain the consultants yourself.
+- **Staff augmentation:** a vendor supplies consultants who work inside your team under your management. You still own the support process.
+- **Outsourced AMS:** a partner owns the support process end to end, with its own ticketing, escalation, SLAs and reporting. You manage the partner, not individual consultants.
+
+If your goal is a support desk that runs without you supervising each consultant, you want outsourced AMS, not staff augmentation.
+
+## SAP AMS vs SAP Managed Services
+
+The terms overlap. **SAP AMS** focuses on the application: modules, configuration, custom code and users. **SAP managed services** is often used more broadly and can also include hosting, infrastructure and Basis operations. Since providers use the labels differently, compare the written scope, not the name.
+
+## How to Switch AMS Partners
+
+Changing partners is mostly a knowledge-transfer exercise. A safe transition usually has four stages:
+
+1. **Discovery:** document modules in use, custom objects, interfaces, open tickets and known recurring issues.
+2. **Knowledge transfer:** sessions with the outgoing team and key users, recorded into a knowledge repository.
+3. **Shadow support:** the new partner works tickets alongside the outgoing team before taking over.
+4. **Handover:** the new partner takes ownership, with a short period of close monitoring and weekly reviews.
+
+Plan the switch away from month-end and year-end close, and make sure system access and the ticketing tool are ready before handover day.
+
+## AMS and the 2027 ECC Deadline
+
+SAP ECC mainstream maintenance ends on 31 December 2027. If you are moving to S/4HANA, decide your post go-live support model before cutover, not after. Our guide to the [SAP ECC end of maintenance in 2027](/blog/sap-ecc-end-of-maintenance-2027-india/) explains the options.
+
+## Checklist: Choosing an SAP AMS Partner
+
+- Which modules and support levels (L1 to L4) are in scope?
+- Are SLA targets written per priority, with response and resolution times?
+- Is there one point of contact who owns your tickets end to end?
+- Where is your system knowledge documented, and who owns that documentation?
+- What do you receive in the monthly report?
+- How are minor enhancements estimated and approved?
+- What happens to knowledge if a consultant leaves?
+- What does the exit and handover process look like if you change partners later?
+
+## How SoftClinch Delivers SAP AMS
+
+SoftClinch provides outsourced [SAP AMS support services](/sap-ams-support/) for S/4HANA and ECC from Chennai, for mid-size companies across India. Our model combines a shared pool of functional and technical consultants, one customer point of contact, a customer-specific knowledge repository and monthly reporting on tickets, ageing and recurring issues. For new implementations and migrations, see our [SAP implementation and S/4HANA consulting](/services/sap-consulting/) services.
+
+## Frequently Asked Questions
+
+### What is SAP AMS in simple terms?
+
+It is ongoing support for your SAP system after go-live: fixing issues, answering user questions, making small changes and keeping the system healthy.
+
+### Is SAP AMS only for S/4HANA?
+
+No. AMS covers SAP ECC as well as S/4HANA. Many companies on ECC use AMS today and plan their S/4HANA move alongside it.
+
+### Can we outsource only part of our SAP support?
+
+Yes. Some companies keep L1 in-house and outsource L2 and L3, or outsource specific modules only. The split should be written into the contract.
+
+### How long does it take to switch SAP AMS partners?
+
+It depends on the number of modules, custom objects and interfaces. Plan for discovery, knowledge transfer and a shadow period before the new partner takes full ownership.
+`,
+  },
+  {
     id: "17",
     slug: "sap-ecc-end-of-maintenance-2027-india",
     title: "SAP ECC End of Maintenance 2027: What Indian Companies Must Decide Now",
     excerpt:
       "SAP ECC 6.0 mainstream maintenance ends on 31 December 2027. Here is what that date really means, the three options Indian companies have, and a realistic plan for the next 12 months.",
-    image: "/blog/sap-enterprise-2026.png",
+    image: "/blog/sap-enterprise-2026.webp",
     category: "SAP",
     author: "SoftClinch Consulting Services",
     publishedDate: "2026-12-04",
@@ -32,7 +180,7 @@ export const DECEMBER_2026_POSTS: BlogPost[] = [
 
 **By SoftClinch Consulting Services** | 9 min read
 
-![SAP ECC end of maintenance 2027 and S/4HANA migration planning](/blog/sap-enterprise-2026.png)
+![SAP ECC end of maintenance 2027 and S/4HANA migration planning](/blog/sap-enterprise-2026.webp)
 
 SAP mainstream maintenance for SAP ECC 6.0 and the wider SAP Business Suite 7 ends on **31 December 2027**. That date is now about a year away, and for many mid-size companies in India it is the single biggest IT decision on the table for 2027.
 
@@ -121,7 +269,7 @@ Brownfield is faster and keeps your history and custom code. Greenfield lets you
     title: "SAP Joule and AI Agents: What They Change for S/4HANA Migration and SAP AMS",
     excerpt:
       "SAP now ships AI migration assistants in SAP Cloud ALM and hundreds of Joule agents. Here is what is real today, what it changes for S/4HANA projects and SAP AMS, and what it does not replace.",
-    image: "/blog/ai-custom-apps.png",
+    image: "/blog/ai-custom-apps.webp",
     category: "SAP",
     author: "SoftClinch Consulting Services",
     publishedDate: "2026-12-04",
@@ -143,7 +291,7 @@ Brownfield is faster and keeps your history and custom code. Greenfield lets you
 
 **By SoftClinch Consulting Services** | 8 min read
 
-![SAP Joule AI agents for S/4HANA migration and AMS](/blog/ai-custom-apps.png)
+![SAP Joule AI agents for S/4HANA migration and AMS](/blog/ai-custom-apps.webp)
 
 SAP has moved quickly from talking about AI to shipping it. In October 2026 SAP and its partners announced a portfolio of **40 Joule assistants and 300 AI agents**, and on 1 December 2026 SAP described **seven AI-powered migration assistants in SAP Cloud ALM**, orchestrated through Joule, covering system analysis, custom code, configuration and data quality.
 
@@ -229,7 +377,7 @@ It can reduce effort on repetitive tickets and monitoring. Ask your AMS partner 
     title: "WhatsApp Business API Pricing in India: What Changed in October 2026 and How to Control Costs",
     excerpt:
       "Since 1 October 2026, Meta bills most WhatsApp Business API messages, including support replies. India accounts must also move to rupee billing by 31 December 2026. Here is what changed and how to keep costs down.",
-    image: "/blog/whatsapp-automation-support.png",
+    image: "/blog/whatsapp-automation-support.webp",
     category: "WhatsApp Automation",
     author: "SoftClinch Consulting Services",
     publishedDate: "2026-12-04",
@@ -250,7 +398,7 @@ It can reduce effort on repetitive tickets and monitoring. Ask your AMS partner 
 
 **By SoftClinch Consulting Services** | 8 min read
 
-![WhatsApp Business API pricing in India](/blog/whatsapp-automation-support.png)
+![WhatsApp Business API pricing in India](/blog/whatsapp-automation-support.webp)
 
 If your business talks to customers through the WhatsApp Business API, your bill changed on **1 October 2026**. Meta now charges for most messages a business sends during a conversation, not only for the templates that start one. Businesses billed in India also face a hard deadline: **move to rupee billing by 31 December 2026**.
 
@@ -343,7 +491,7 @@ Yes, if it serves your business, such as support, bookings or orders. General-pu
     title: "DPDP Act Compliance for Business Websites, Forms and WhatsApp Lists: The May 2027 Checklist",
     excerpt:
       "India's DPDP Rules become fully enforceable on 13 May 2027. Here is a practical checklist for the places most businesses collect personal data: website forms, cookies, CRMs and WhatsApp lists.",
-    image: "/blog/digital-transformation-2026.png",
+    image: "/blog/digital-transformation-2026.webp",
     category: "Custom Development",
     author: "SoftClinch Consulting Services",
     publishedDate: "2026-12-04",
@@ -365,7 +513,7 @@ Yes, if it serves your business, such as support, bookings or orders. General-pu
 
 **By SoftClinch Consulting Services** | 9 min read
 
-![DPDP Act compliance for business websites and forms](/blog/digital-transformation-2026.png)
+![DPDP Act compliance for business websites and forms](/blog/digital-transformation-2026.webp)
 
 India's **Digital Personal Data Protection (DPDP) Act, 2023** and the **DPDP Rules, 2025** are being phased in. The consent manager framework started on 13 November 2026, and the main obligations on businesses, covering notice, consent, security, breach reporting and the rights of individuals, become enforceable on **13 May 2027**. On the same date the older SPDI Rules are repealed.
 
@@ -458,7 +606,7 @@ Penalties can reach ₹250 crore for the most serious failures, such as not taki
     title: "AI Agents for Indian SMEs in 2027: From Experiments to Real Workflows",
     excerpt:
       "Most Indian SMEs now use AI in some form, but very few have made it part of how they run. Here is how to pick the first AI agent worth building, what it costs to run, and how to keep it safe.",
-    image: "/blog/lead-gen-automation.png",
+    image: "/blog/lead-gen-automation.webp",
     category: "AI & Customer Experience",
     author: "SoftClinch Consulting Services",
     publishedDate: "2026-12-04",
@@ -479,7 +627,7 @@ Penalties can reach ₹250 crore for the most serious failures, such as not taki
 
 **By SoftClinch Consulting Services** | 8 min read
 
-![AI agents for Indian SMEs in 2027](/blog/lead-gen-automation.png)
+![AI agents for Indian SMEs in 2027](/blog/lead-gen-automation.webp)
 
 AI use is now common among Indian small and mid-size businesses. Turning it into everyday operations is not. In **Dun & Bradstreet India's 2026 survey of 210 MSME leaders, 76% said they use AI in some form, but only 5% had made it core to how they operate**.
 

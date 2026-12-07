@@ -78,7 +78,7 @@ const processSteps = [
   {
     step: "04",
     title: "Deploy & SLA Support",
-    desc: "Zero-downtime deployment on AWS, Azure, or Cloudflare, paired with proactive monitoring and guaranteed {{ENTERPRISE_SYSTEM_UPTIME_SLA}} uptime SLA.",
+    desc: "Zero-downtime deployment on AWS, Azure, or Cloudflare, paired with proactive monitoring and agreed uptime SLAs.",
   },
 ];
 
@@ -231,51 +231,7 @@ export const CustomAppDev = () => {
           </div>
         </section>
 
-        {/* PROOF SECTION */}
-        <section className="mb-24 bg-white border border-slate-200 rounded-[2.5rem] p-8 sm:p-12 shadow-sm">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-10">
-              <span className="text-xs font-bold uppercase tracking-widest text-brand-navy block mb-2">Proven Results</span>
-              <h2 className="text-3xl font-display font-bold text-slate-900">
-                Enterprise Engineering Case Study
-              </h2>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-200 rounded-3xl p-8 sm:p-10">
-              <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-200">
-                <div>
-                  <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Industry</span>
-                  <span className="text-lg font-bold text-brand-navy">{"{{CASE_STUDY_CLIENT_INDUSTRY}}"}</span>
-                </div>
-                <div>
-                  <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Platform</span>
-                  <span className="text-base font-semibold text-slate-700">Custom Cloud Portal &amp; SAP Sync</span>
-                </div>
-                <div>
-                  <span className="text-xs uppercase tracking-wider text-slate-500 font-bold block mb-1">Impact</span>
-                  <span className="text-lg font-bold text-emerald-600">{"{{CASE_STUDY_RESULT}}"}</span>
-                </div>
-              </div>
-              <p className="text-slate-600 text-sm leading-relaxed mb-6">
-                {"{{CASE_STUDY_SUMMARY}}"}
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
-                <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                  <div className="text-2xl font-bold text-brand-navy mb-1">{"{{CASE_STUDY_METRIC_1}}"}</div>
-                  <div className="text-xs text-slate-500">Order Processing Speed</div>
-                </div>
-                <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                  <div className="text-2xl font-bold text-brand-navy mb-1">{"{{CASE_STUDY_METRIC_2}}"}</div>
-                  <div className="text-xs text-slate-500">License Cost Reduction</div>
-                </div>
-                <div className="bg-white p-4 rounded-xl border border-slate-200/80">
-                  <div className="text-2xl font-bold text-brand-navy mb-1">{"{{ENTERPRISE_SYSTEM_UPTIME_SLA}}"}</div>
-                  <div className="text-xs text-slate-500">Availability SLA</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* Proof section removed: it shipped with unfilled {{...}} placeholders. Re-add with a real, client-approved case study. */}
 
         {/* TECH STACK SECTION */}
         <section className="mb-24">

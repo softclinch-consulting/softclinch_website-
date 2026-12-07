@@ -109,6 +109,7 @@ const CaseStudyBlock = ({ title, description, image, results, index }: any) => (
     <div className="flex-1">
       <h3 className="text-3xl font-display font-bold text-slate-900 mb-6">{title}</h3>
       <p className="text-slate-600 leading-relaxed mb-8 text-lg">{description}</p>
+      {results.length > 0 && (
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
         {results.map((result: any, idx: number) => (
           <div key={idx} className="text-center p-4 bg-white/50 backdrop-blur-sm rounded-xl border border-slate-200/50">
@@ -117,6 +118,7 @@ const CaseStudyBlock = ({ title, description, image, results, index }: any) => (
           </div>
         ))}
       </div>
+      )}
     </div>
   </motion.div>
 );
@@ -211,7 +213,7 @@ export const Services = () => {
       title: "Enterprise-Grade Solutions",
       description: "Built for scale with robust architecture, security, and performance optimization.",
       metrics: [
-        { value: "{{ENTERPRISE_SYSTEM_UPTIME_SLA}}", label: "Uptime SLA" },
+        { value: "L1–L4", label: "Support Tiers" },
         { value: "24/7", label: "SLA Support" }
       ]
     },
@@ -238,21 +240,13 @@ export const Services = () => {
       title: "Enterprise Commerce Platform Overhaul",
       description: "Complete digital overhaul for a retail client, modernizing store architecture and optimizing catalog discovery.",
       image: "/custom_app_dev_hero.webp",
-      results: [
-        { value: "{{CASE_STUDY_1_SALES_GROWTH}}", label: "Sales Impact" },
-        { value: "{{CASE_STUDY_1_LOAD_TIME}}", label: "Performance Gain" },
-        { value: "{{CASE_STUDY_1_SATISFACTION}}", label: "Customer CSAT" }
-      ]
+      results: [] as { value: string; label: string }[] // add real, client-approved results here
     },
     {
       title: "Manufacturing SAP S/4HANA Migration",
       description: "End-to-end SAP deployment for manufacturing client, streamlining core supply chain workflows and system accuracy.",
       image: "/sap_consulting_hero_v2.webp",
-      results: [
-        { value: "{{CASE_STUDY_2_COST_SAVINGS}}", label: "Cost Efficiency" },
-        { value: "{{CASE_STUDY_2_PROCESS_SPEED}}", label: "Process Speed" },
-        { value: "{{CASE_STUDY_2_ACCURACY}}", label: "System Accuracy" }
-      ]
+      results: [] as { value: string; label: string }[] // add real, client-approved results here
     }
   ];
 
@@ -267,7 +261,7 @@ export const Services = () => {
         {/* Hero Image Background */}
         <div className="absolute right-0 top-1/2 transform -translate-y-1/2 w-1/2 h-full opacity-10">
           <img
-            src="/digital_marketing_hero.png"
+            src="/digital_marketing_hero.webp"
             alt="Services Hero"
             className="w-full h-full object-cover"
           />

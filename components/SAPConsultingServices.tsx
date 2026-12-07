@@ -206,7 +206,7 @@ export const SAPConsultingServices = () => {
       ],
       challenge: "Inefficient inventory management and process bottlenecks.",
       solution: "Implemented SAP ERP for real-time inventory tracking, financial automation, and supply chain optimization.",
-      result: "Increased operational efficiency by {{CASE_STUDY_RESULT}}, enhanced reporting, and seamless process integration."
+      result: "Improved operational efficiency, enhanced reporting, and seamless process integration."
     },
     {
       title: "Reliable SAP AMS Support for Business Continuity",
@@ -222,7 +222,7 @@ export const SAPConsultingServices = () => {
       ],
       challenge: "Frequent SAP downtimes affecting production and service delivery.",
       solution: "Implemented a proactive monitoring system with regular performance tuning and security enhancements.",
-      result: "{{ENTERPRISE_SYSTEM_UPTIME_SLA}} system uptime, faster response times, and improved business operations."
+      result: "More stable SAP operations, faster response times, and improved business continuity."
     }
   ];
 
@@ -272,9 +272,9 @@ export const SAPConsultingServices = () => {
                 variants={itemVariants}
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-navy leading-[1.12] font-display"
               >
-                SAP Consulting &amp; S/4HANA <br />
+                SAP Implementation Partner &amp; <br />
                 <span className="text-brand-terracotta">
-                  Implementation in Chennai &amp; India
+                  S/4HANA Consulting in India
                 </span>
               </motion.h1>
 
@@ -282,7 +282,7 @@ export const SAPConsultingServices = () => {
                 variants={itemVariants}
                 className="text-lg text-slate-600 leading-relaxed font-semibold"
               >
-                SoftClinch delivers end-to-end SAP S/4HANA implementation and rollout services from Chennai. Our consultants specialize in business process optimization, S/4HANA migration, global rollouts, and multi-system integration for enterprise organizations across India that require structured ERP deployments, predictable timelines, and measurable return on investment.
+                SoftClinch is an SAP implementation partner for mid-size companies, delivering end-to-end SAP S/4HANA implementation and rollout services from Chennai. Our consultants specialize in business process optimization, S/4HANA migration, global rollouts, and multi-system integration for enterprise organizations across India that require structured ERP deployments, predictable timelines, and measurable return on investment.
               </motion.p>
 
               {/* Quick Module Tags */}
@@ -835,9 +835,8 @@ export const SAPConsultingServices = () => {
 
                   {/* Status Indicator */}
                   <div className="flex justify-between items-center mb-6">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/35 text-emerald-300 text-[10px] font-black tracking-wider uppercase">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                      Online Now
+                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white/80 text-[10px] font-black tracking-wider uppercase">
+                      Direct Contact
                     </span>
                     <span className="text-white/35 text-xs font-black select-none">SAP HEAD</span>
                   </div>

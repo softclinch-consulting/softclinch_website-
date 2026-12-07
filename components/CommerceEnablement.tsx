@@ -1239,7 +1239,7 @@ export function CommerceEnablement() {
               <ServiceMediaPanel
                 title="Connected Commerce System"
                 subtitle="Platform, Products, CX, Marketing, Communication, Analytics, and Operations synchronized into one growth engine."
-                imageSrc="/enterprise_hero_illustration.png"
+                imageSrc="/enterprise_hero_illustration.webp"
                 imageAlt="Commerce enablement system preview"
                 theme="light"
                 points={[

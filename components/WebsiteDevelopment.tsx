@@ -138,7 +138,7 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
       category: "Corporate Business Website",
       description:
         "Lead-generation corporate website with comprehensive product specifications, catalog downloads, and WhatsApp inquiry routing.",
-      stats: "{{CASE_STUDY_INQUIRY_GROWTH}}",
+      stats: "", // add a real, client-approved result here
       tags: ["Next.js", "SEO", "WhatsApp Integration"],
     },
     {
@@ -146,7 +146,7 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
       category: "WooCommerce E-Commerce",
       description:
         "High-volume fashion e-commerce storefront with customized filter navigation, Razorpay payment gateway, and automated order updates.",
-      stats: "{{CASE_STUDY_CHECKOUT_COMPLETION}}",
+      stats: "", // add a real, client-approved result here
       tags: ["WooCommerce", "Razorpay", "Mobile-First"],
     },
     {
@@ -154,7 +154,7 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
       category: "Medical & Service Booking",
       description:
         "Clean, reassuring digital presence with doctor profiles, appointment booking integration, and local SEO optimization.",
-      stats: "{{CASE_STUDY_LOCAL_RANKINGS}}",
+      stats: "", // add a real, client-approved result here
       tags: ["Local SEO", "Booking System", "Fast Loading"],
     },
     {
@@ -162,7 +162,7 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
       category: "Global Export & Catalog",
       description:
         "Multilingual global B2B portal serving buyers across Asia and Europe with interactive product demos and quotation flows.",
-      stats: "{{CASE_STUDY_CWV_SCORE}}",
+      stats: "", // add a real, client-approved result here
       tags: ["Enterprise UI", "B2B Catalog", "Global CDN"],
     },
   ];
@@ -394,9 +394,11 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
                     <span className="text-xs font-bold uppercase tracking-wider text-brand-terracotta bg-brand-terracotta/10 px-3 py-1 rounded-full">
                       {item.category}
                     </span>
-                    <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/60">
-                      {item.stats}
-                    </span>
+                    {item.stats && (
+                      <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200/60">
+                        {item.stats}
+                      </span>
+                    )}
                   </div>
 
                   <h3 className="text-2xl font-bold text-slate-900 mb-3">{item.title}</h3>

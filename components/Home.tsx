@@ -16,7 +16,7 @@ const Hero = () => {
     {
       title: (
         <>
-          SAP Consulting &amp;<br />
+          SAP Consulting Services &amp;<br />
           AMS Support for<br />
           Mid-Size Enterprises
         </>
@@ -242,7 +242,7 @@ const Stats = () => (
         {[
           { label: 'Years of Enterprise SAP & Tech Consulting', value: '10+' },
           { label: 'Successful Enterprise & Digital Projects', value: '150+' },
-          { label: 'Enterprise System Uptime Commitment', value: '{{ENTERPRISE_SYSTEM_UPTIME_SLA}}' },
+          { label: 'SAP Support Tiers Covered', value: 'L1–L4' },
           { label: 'SAP, Tech & Digital Growth Specialists', value: '45+' }
         ].map((stat, i) => (
           <motion.div
@@ -1067,7 +1067,7 @@ const FAQ = () => {
     },
     {
       q: "What are your support SLAs and response times?",
-      a: "We deliver structured SLA frameworks with defined response windows (L1 to L4 support tiers) tailored to enterprise business criticality {{VERIFY_SLA_TIERS}}."
+      a: "We deliver structured SLA frameworks with defined response windows (L1 to L4 support tiers) tailored to enterprise business criticality, from Priority 1 critical incidents to Priority 4 standard requests."
     },
     {
       q: "Where is SoftClinch located, and how can we schedule an assessment?",

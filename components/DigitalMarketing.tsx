@@ -126,18 +126,18 @@ export const DigitalMarketing = () => {
             {[
               {
                 icon: TrendingUp,
-                title: "{{CASE_STUDY_ROI_GROWTH}}",
-                description: "Average ROI Growth",
+                title: "Google & Meta Ads",
+                description: "Search and social campaigns run end to end",
               },
               {
                 icon: Target,
-                title: "{{CASE_STUDY_LEAD_INCREASE}}",
-                description: "Increase in Qualified Leads",
+                title: "B2B Leads",
+                description: "Campaigns built around qualified enquiries",
               },
               {
                 icon: BarChart,
-                title: "{{CASE_STUDY_CAC_REDUCTION}}",
-                description: "Lower Customer Acquisition Cost",
+                title: "GA4 Tracking",
+                description: "Conversion tracking you can verify",
               },
               {
                 icon: Search,

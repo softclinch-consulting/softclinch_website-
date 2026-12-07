@@ -11,17 +11,17 @@ import {
 import { sapAmsFaq } from "@/lib/faqs";
 
 const canonicalPath = "/sap-ams-support";
-const title = "SAP AMS Support Services in Chennai & India | SoftClinch";
+const title = "SAP AMS Support & Managed Services in India | SoftClinch";
 const description =
-  "SLA-based SAP AMS support in Chennai for S/4HANA & ECC: incident resolution, enhancements and L1-L4 support. Talk to our AMS lead today.";
+  "Outsourced SAP AMS for S/4HANA and ECC: application management services with L1–L4 support, SLAs and one point of contact, from our Chennai team.";
 
 export const metadata = buildMetadata({
   title,
   description,
-  ogTitle: "24x7 SAP AMS Support Services in Chennai | SoftClinch",
+  ogTitle: "SAP AMS & Application Management Services | SoftClinch",
   ogDescription:
     "Enterprise SAP AMS support in Chennai with guaranteed SLA response times, functional monitoring & user training. Schedule your AMS review.",
-  twitterTitle: "SAP AMS Support Services in Chennai & India | SoftClinch",
+  twitterTitle: title,
   twitterDescription:
     "24x7 SLA-backed SAP AMS support, incident management & ECC/S4HANA enhancements in Chennai.",
   canonicalPath,
@@ -69,8 +69,8 @@ export default function SAPAmsSupportPage() {
       <SAPConsulting faqs={sapAmsFaq} />
       <RelatedReading
         slugs={[
-          "how-sap-helps-enterprises-scale-2026",
-          "seo-vs-geo-vs-aeo-traffic-2026",
+          "what-is-sap-ams",
+          "sap-ecc-end-of-maintenance-2027-india",
         ]}
       />
     </>

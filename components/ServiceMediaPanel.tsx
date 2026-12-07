@@ -48,7 +48,7 @@ export function ServiceMediaPanel({
                 dark ? "text-white/60" : "text-brand-terracotta",
               ].join(" ")}
             >
-              {mode === "video" ? "Video Preview" : "Visual Preview"}
+              {mode === "video" ? "Video Overview" : "At a Glance"}
             </p>
             <h3 className="mt-2 text-2xl font-bold">{title}</h3>
             <p className={["mt-2 text-sm leading-7", dark ? "text-slate-300" : "text-slate-600"].join(" ")}>

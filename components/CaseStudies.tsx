@@ -37,17 +37,15 @@ const CASE_STUDIES: CaseStudy[] = [
     id: "automotive-s4hana-migration",
     badge: "SAP S/4HANA Migration",
     title: "Zero-Downtime S/4HANA Migration for Tier-1 Automotive Manufacturer",
-    industry: "{{CLIENT_INDUSTRY}} (Tier-1 Automotive Component Manufacturing, Chennai)",
-    erpVersion: "{{ERP_VERSION}} (SAP ECC 6.0 EHP7 to S/4HANA 2023)",
+    industry: "Tier-1 Automotive Component Manufacturing, Chennai",
+    erpVersion: "SAP ECC 6.0 EHP7 to S/4HANA 2023",
     scope: "Finance (FI/CO), Materials Management (MM), Production Planning (PP), Sales & Distribution (SD)",
     challenge:
-      "{{CHALLENGE}} Legacy ECC system hindered real-time inventory visibility across 3 manufacturing plants, with over 450 custom ABAP programs causing performance bottlenecks and monthly financial close delays of 7 business days.",
+      "Legacy ECC system hindered real-time inventory visibility across 3 manufacturing plants, with over 450 custom ABAP programs causing performance bottlenecks and monthly financial close delays of 7 business days.",
     solution:
-      "{{SOLUTION}} SoftClinch executed a phased Brownfield transition with comprehensive custom code remediation using SAP Readiness Check 2.0, automated business partner data mapping, and dual-run financial reconciliation.",
+      "SoftClinch executed a phased Brownfield transition with comprehensive custom code remediation using SAP Readiness Check 2.0, automated business partner data mapping, and dual-run financial reconciliation.",
     outcomes: [
-      { metric: "{{CASE_STUDY_RESULT}}", label: "Cutover Downtime" },
       { metric: "100%", label: "Custom ABAP Code Remediated" },
-      { metric: "{{CASE_STUDY_RESULT}}", label: "Financial Close Acceleration" },
       { metric: "Zero", label: "Disruptions to Plant Dispatch" },
     ],
     highlights: [
@@ -60,17 +58,15 @@ const CASE_STUDIES: CaseStudy[] = [
     id: "manufacturing-24x7-ams-support",
     badge: "Enterprise 24/7 AMS Support",
     title: "Round-the-Clock Application Management & Incident SLA Optimization",
-    industry: "{{CLIENT_INDUSTRY}} (Industrial Equipment & Precision Engineering)",
-    erpVersion: "{{ERP_VERSION}} (SAP ECC 6.0 EHP8 Enterprise Landscape)",
+    industry: "Industrial Equipment & Precision Engineering",
+    erpVersion: "SAP ECC 6.0 EHP8 Enterprise Landscape",
     scope: "L1-L3 Incident Resolution, Preventive Maintenance, Minor Enhancements (BASIS, ABAP, FICO, MM, PM)",
     challenge:
-      "{{CHALLENGE}} Client experienced recurring production line ticket backlogs, slow P1 incident resolution times from their previous vendor, and unbudgeted system downtime during peak quarterly shipping cycles.",
+      "Client experienced recurring production line ticket backlogs, slow P1 incident resolution times from their previous vendor, and unbudgeted system downtime during peak quarterly shipping cycles.",
     solution:
-      "{{SOLUTION}} SoftClinch transitioned the landscape into a dedicated 24/7 AMS delivery model with ITIL-aligned governance, proactive database health checks, automated batch-job monitoring, and dedicated Chennai-based functional leads.",
+      "SoftClinch transitioned the landscape into a dedicated 24/7 AMS delivery model with ITIL-aligned governance, proactive database health checks, automated batch-job monitoring, and dedicated Chennai-based functional leads.",
     outcomes: [
-      { metric: "{{ENTERPRISE_SYSTEM_UPTIME_SLA}}", label: "System Uptime Maintained" },
       { metric: "< 15 Mins", label: "Critical Incident Response Time" },
-      { metric: "{{CASE_STUDY_RESULT}}", label: "Monthly Ticket Backlog Reduction" },
       { metric: "100%", label: "Contractual SLA Adherence" },
     ],
     highlights: [
@@ -83,17 +79,15 @@ const CASE_STUDIES: CaseStudy[] = [
     id: "multi-plant-ecc-rollout",
     badge: "Multi-Plant ERP Rollout",
     title: "Multi-Plant SAP Template Rollout & Warehouse Automation Integration",
-    industry: "{{CLIENT_INDUSTRY}} (Chemical & Process Manufacturing)",
-    erpVersion: "{{ERP_VERSION}} (SAP S/4HANA & SAP EWM Integration)",
+    industry: "Chemical & Process Manufacturing",
+    erpVersion: "SAP S/4HANA & SAP EWM Integration",
     scope: "Plant Maintenance (PM), Quality Management (QM), Extended Warehouse Management (EWM), GST Compliance",
     challenge:
-      "{{CHALLENGE}} Rapid acquisition of 2 new regional chemical processing units resulted in disparate legacy accounting systems, lack of lot-level traceability, and non-standardized statutory reporting across states.",
+      "Rapid acquisition of 2 new regional chemical processing units resulted in disparate legacy accounting systems, lack of lot-level traceability, and non-standardized statutory reporting across states.",
     solution:
-      "{{SOLUTION}} SoftClinch configured and rolled out a unified enterprise global template, establishing standardized chart of accounts, automated barcode/RFID scanning at factory gates, and real-time electronic waybill integration.",
+      "SoftClinch configured and rolled out a unified enterprise global template, establishing standardized chart of accounts, automated barcode/RFID scanning at factory gates, and real-time electronic waybill integration.",
     outcomes: [
-      { metric: "{{CASE_STUDY_RESULT}}", label: "Inventory Accuracy Improvement" },
       { metric: "4 Plants", label: "Standardized on Single ERP Tenant" },
-      { metric: "{{CASE_STUDY_RESULT}}", label: "Dispatch Processing Cycle Time" },
       { metric: "100%", label: "Statutory E-Invoicing Compliance" },
     ],
     highlights: [
@@ -234,7 +228,7 @@ export function CaseStudies() {
                 <h4 className="text-xs uppercase font-bold tracking-widest text-slate-500 mb-4">
                   Measurable Business Outcomes
                 </h4>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div className="grid grid-cols-2 gap-4">
                   {study.outcomes.map((outcome, oIdx) => (
                     <div
                       key={oIdx}

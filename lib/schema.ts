@@ -1,6 +1,15 @@
 import { CONTACT } from "./contact";
 import { SITE_NAME, getSiteUrl } from "./site";
 
+/** Absolute URL with the trailing slash the site uses for canonicals (e.g. /blog -> https://softclinch.com/blog/). */
+function canonicalUrl(path: string) {
+  const url = new URL(path, getSiteUrl());
+  if (url.pathname !== "/" && !url.pathname.endsWith("/")) {
+    url.pathname = `${url.pathname}/`;
+  }
+  return url.toString();
+}
+
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -14,6 +23,12 @@ export function organizationJsonLd() {
     email: "info@softclinch.com",
     telephone: "+91 94456 79878",
     priceRange: "₹₹",
+    foundingDate: "2016",
+    founder: {
+      "@type": "Person",
+      name: "V Uppili Venkatesan",
+      jobTitle: "Founder and Director Technical",
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: "No: 30, 53rd St, opposite to Anjaneyar Temple, Ashok Nagar",
@@ -89,8 +104,8 @@ export function webpageJsonLd({
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": `${siteUrl}${canonicalPath}#webpage`,
-    url: `${siteUrl}${canonicalPath}`,
+    "@id": `${canonicalUrl(canonicalPath)}#webpage`,
+    url: canonicalUrl(canonicalPath),
     name: title,
     ...(description ? { description } : {}),
     ...(keywords && keywords.length > 0 ? { keywords: keywords.join(", ") } : {}),
@@ -118,7 +133,6 @@ export function serviceJsonLd({
   offers?: Record<string, unknown> | Array<Record<string, unknown>>;
   hasOfferCatalog?: Record<string, unknown>;
 }) {
-  const siteUrl = getSiteUrl();
   let areas: unknown = [
     { "@type": "City", name: "Chennai" },
     { "@type": "AdministrativeArea", name: "Tamil Nadu" },
@@ -135,13 +149,13 @@ export function serviceJsonLd({
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${siteUrl}${canonicalPath}#service`,
+    "@id": `${canonicalUrl(canonicalPath)}#service`,
     name,
     description,
     provider: { "@id": `${getSiteUrl()}/#organization` },
     ...(serviceType ? { serviceType } : {}),
     areaServed: areas,
-    url: `${siteUrl}${canonicalPath}`,
+    url: canonicalUrl(canonicalPath),
     ...(offers ? { offers } : {}),
     ...(hasOfferCatalog ? { hasOfferCatalog } : {}),
   };
@@ -186,7 +200,6 @@ export function faqJsonLd(
 export function breadcrumbJsonLd(
   items: Array<{ name: string; path: string }>
 ) {
-  const siteUrl = getSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -194,7 +207,7 @@ export function breadcrumbJsonLd(
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: new URL(item.path, siteUrl).toString(),
+      item: canonicalUrl(item.path),
     })),
   };
 }
@@ -202,12 +215,11 @@ export function breadcrumbJsonLd(
 export function blogCollectionJsonLd(
   posts: Array<{ title: string; slug: string; publishedDate: string }>
 ) {
-  const siteUrl = getSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": `${siteUrl}/blog#collection`,
-    url: `${siteUrl}/blog`,
+    "@id": `${canonicalUrl("/blog")}#collection`,
+    url: canonicalUrl("/blog"),
     name: "SoftClinch Engineering & Technology Insights",
     description: "In-depth insights, case studies, and engineering guides on SAP, AI agents, custom software development, and digital marketing.",
     mainEntity: {
@@ -216,7 +228,7 @@ export function blogCollectionJsonLd(
         "@type": "ListItem",
         position: index + 1,
         name: post.title,
-        url: `${siteUrl}/blog/${post.slug}`,
+        url: canonicalUrl(`/blog/${post.slug}`),
       })),
     },
   };
