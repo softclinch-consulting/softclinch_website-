@@ -91,6 +91,11 @@ const trustPoints = [
   "Automation",
   "AI",
   "Integrations",
+  {
+    question: "Should our ecommerce website be built on WooCommerce or as a custom platform?",
+    answer:
+      "WooCommerce suits most small and mid-size stores and is quicker to launch. A custom ecommerce build suits stores with complex pricing, B2B ordering, large catalogues or deep ERP integration. We recommend one after reviewing your catalogue, order volume and integrations.",
+  },
 ];
 
 const processSteps = [

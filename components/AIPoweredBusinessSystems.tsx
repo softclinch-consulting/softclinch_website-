@@ -364,7 +364,7 @@ export function AIPoweredBusinessSystems() {
               </h1>
               
               <p className="mt-6 text-lg sm:text-xl leading-relaxed text-slate-600 font-normal">
-                SoftClinch delivers AI business automation services and custom AI agents from Chennai for modern organizations across India. We design intelligent workflows, autonomous support agents, and predictive business systems for companies seeking to eliminate repetitive manual work, connect disparate enterprise tools, and accelerate operational productivity.
+                SoftClinch is an AI development company in Chennai, building custom AI agents, AI chatbots and AI automation for organizations across India. We design intelligent workflows, autonomous support agents, and predictive business systems for companies seeking to eliminate repetitive manual work, connect disparate enterprise tools, and accelerate operational productivity.
               </p>
               
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-500 font-medium">

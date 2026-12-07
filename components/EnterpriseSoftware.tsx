@@ -22,6 +22,7 @@ import { FaqSection } from "@/components/FaqSection";
 import { ServiceStatStrip } from "@/components/ServiceStatStrip";
 import { ServiceMediaPanel } from "@/components/ServiceMediaPanel";
 import { reviews } from "@/lib/reviews";
+import { enterpriseSoftwareFaq } from "@/lib/faqs";
 
 const trustItems = [
   { value: "AI + Cloud", label: "Built for modern digital transformation" },
@@ -369,30 +370,6 @@ const technologyGroups = [
 ];
 
 
-
-const faqItems = [
-  {
-    question: "What industries do you work with?",
-    answer:
-      "We work with enterprise businesses, eCommerce brands, healthcare, logistics, retail, finance, education, and SaaS startups.",
-  },
-  {
-    question: "Do you provide AI integration services?",
-    answer:
-      "Yes, we provide AI integration services including chatbots, automation systems, analytics, and machine learning solutions.",
-  },
-  {
-    question: "Can you develop custom enterprise software?",
-    answer:
-      "Yes, we develop enterprise-grade applications customized to your business workflows and operational requirements.",
-  },
-  {
-    question: "Do you build scalable SaaS applications?",
-    answer:
-      "Yes, we develop scalable SaaS applications with multi-user architecture, analytics, and subscription systems.",
-  },
-];
-
 function ListBlock({ items }: { items: string[] }) {
   return (
     <ul className="space-y-3 text-slate-700">
@@ -425,7 +402,7 @@ export function EnterpriseSoftware() {
                 ERP, Enterprise Software & SaaS Development
               </h1>
               <p className="mt-6 max-w-4xl text-base sm:text-lg leading-relaxed text-slate-600 font-medium">
-                SoftClinch delivers custom enterprise software and SaaS development from its Chennai engineering team. We architect secure cloud-native platforms, ERP extensions, CRM systems, and workflow automation for growing enterprises across India needing robust software tailored to complex operations, multi-user permissions, and scalable business processes.
+                SoftClinch is an ERP and enterprise software development company: our Chennai engineering team builds custom ERP, enterprise software and SaaS platforms. We architect secure cloud-native platforms, ERP extensions, CRM systems, and workflow automation for growing enterprises across India needing robust software tailored to complex operations, multi-user permissions, and scalable business processes.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
@@ -891,7 +868,7 @@ export function EnterpriseSoftware() {
       </section>
 
       {/* FAQs */}
-      <FaqSection title="Frequently Asked Questions" items={faqItems} includeSEO={false} />
+      <FaqSection title="Frequently Asked Questions" items={enterpriseSoftwareFaq} includeSEO={false} />
 
       {/* CTA Section */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 border-t border-slate-200/80">

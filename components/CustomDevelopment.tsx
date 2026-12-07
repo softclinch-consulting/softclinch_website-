@@ -81,7 +81,7 @@ const heroSlides = [
     title: "Custom Software & App Development Company in Chennai",
     subtitle: "Your Business Has a Problem. We Can Build the Solution.",
     description:
-      "SoftClinch engineers custom software and application development solutions from Chennai for growing businesses across Tamil Nadu and India. We build tailored SaaS platforms, internal tools, customer portals, and mobile apps for companies that have outgrown off-the-shelf software and need secure, scalable systems aligned with their operational workflows.",
+      "SoftClinch is a custom software and app development company in Chennai, building software for growing businesses across Tamil Nadu and India. We build tailored SaaS platforms, internal tools, customer portals, and mobile apps for companies that have outgrown off-the-shelf software and need secure, scalable systems aligned with their operational workflows.",
     highlight:
       "Tell us what you need. We'll help you turn your requirement into a practical digital solution.",
     primaryCta: "Discuss Your Requirement",

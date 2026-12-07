@@ -1,6 +1,7 @@
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { Services } from "@/components/Services";
 import { buildMetadata } from "@/lib/seo";
+import { FaqSection } from "@/components/FaqSection";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
@@ -75,6 +76,7 @@ export default function ServicesPage() {
         ]}
       />
       <Services />
+      <FaqSection title="Frequently Asked Questions" items={servicesFaq} />
     </>
   );
 }

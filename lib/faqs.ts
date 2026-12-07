@@ -24,6 +24,11 @@ export const digitalMarketingFaq: FaqItem[] = [
     answer:
       "SEO typically starts showing measurable improvements within 3-6 months depending on industry competition and website authority.",
   },
+  {
+    question: "Are you an SEO company or a full digital marketing agency?",
+    answer:
+      "Both. Some clients hire us only as an SEO company for organic growth; others use us as their full digital marketing agency for SEO, Google Ads, Meta Ads and AI search visibility, with one team accountable for leads and reporting.",
+  },
 ];
 
 export const sapConsultingFaq: FaqItem[] = [
@@ -157,6 +162,11 @@ export const customDevelopmentFaq: FaqItem[] = [
     answer:
       "No. SoftClinch works with businesses across Tamil Nadu, including Chennai, Coimbatore, Madurai, Salem, Tiruppur, Erode, Hosur, Vellore, Tiruchirappalli, and other locations.",
   },
+  {
+    question: "How much does custom software development cost?",
+    answer:
+      "It depends on the number of users and roles, the screens and workflows involved, integrations with your existing systems, and whether you need web, mobile or both. We start with a short discovery call and then give a fixed-scope proposal, so you know the cost and timeline before development begins.",
+  },
 ];
 
 
@@ -191,6 +201,11 @@ export const whatsappAutomationFaq: FaqItem[] = [
     answer:
       "Our dashboard tracks delivery rates, read rates, response times, conversion rates, and custom workflow completion metrics.",
   },
+  {
+    question: "What can WhatsApp automation do for my business?",
+    answer:
+      "WhatsApp automation can send order and payment updates, follow up new leads within minutes, answer common questions with a chatbot, remind customers about appointments and renewals, and send messages triggered by your CRM or ERP, all through the official WhatsApp Business API.",
+  },
 ];
 
 export const chennaiWebsiteFaq: FaqItem[] = [
@@ -217,5 +232,38 @@ export const chennaiWebsiteFaq: FaqItem[] = [
     answer:
       // TODO: Detail on-page technical checklist items included
       "Every website we deliver includes essential technical SEO foundations: responsive mobile design, fast Core Web Vitals performance, semantic HTML5, XML sitemaps, Open Graph metadata, and structured schema markup for Google Search.",
+  },
+];
+
+export const enterpriseSoftwareFaq: FaqItem[] = [
+  {
+    question: "What industries do you work with?",
+    answer:
+      "We work with enterprise businesses, eCommerce brands, healthcare, logistics, retail, finance, education, and SaaS startups.",
+  },
+  {
+    question: "Do you provide AI integration services?",
+    answer:
+      "Yes, we provide AI integration services including chatbots, automation systems, analytics, and machine learning solutions.",
+  },
+  {
+    question: "Can you develop custom enterprise software?",
+    answer:
+      "Yes, we develop enterprise-grade applications customized to your business workflows and operational requirements.",
+  },
+  {
+    question: "Do you build scalable SaaS applications?",
+    answer:
+      "Yes, we develop scalable SaaS applications with multi-user architecture, analytics, and subscription systems.",
+  },
+  {
+    question: "Do you build custom ERP software?",
+    answer:
+      "Yes. We build custom ERP modules and complete ERP systems for companies whose processes don't fit off-the-shelf ERP, and we extend or integrate existing ERPs such as SAP so data flows between systems.",
+  },
+  {
+    question: "Can you modernise our legacy application?",
+    answer:
+      "Yes. We assess the existing system, keep the data and business rules that matter, and rebuild it in stages on a modern web or cloud platform, so daily operations are not disrupted during the move.",
   },
 ];

@@ -70,7 +70,7 @@ export const DigitalMarketing = () => {
               </h1>
 
               <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-                SoftClinch delivers performance-driven digital marketing and SEO services from Chennai for B2B enterprises and growing brands across India. We combine search engine optimization, Google Ads management, Meta Ads, and AI search visibility (GEO/AEO) for businesses wanting to generate qualified sales inquiries, lower customer acquisition costs, and build predictable digital pipelines.
+                SoftClinch is a digital marketing agency and SEO company in Chennai, delivering performance-driven marketing for B2B enterprises and growing brands across India. We combine search engine optimization, Google Ads management, Meta Ads, and AI search visibility (GEO/AEO) for businesses wanting to generate qualified sales inquiries, lower customer acquisition costs, and build predictable digital pipelines.
               </p>
 
               <div className="flex gap-4 flex-wrap">

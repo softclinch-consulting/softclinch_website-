@@ -173,4 +173,14 @@ export const aiPoweredBusinessSystemsFaq: FaqItem[] = [
     answer:
       "Typical engagements include AI workflow automation, custom CRM systems, WhatsApp automation, approval systems, executive dashboards, operational routing, and digital growth infrastructure.",
   },
+  {
+    question: "What does an AI development company build for a business?",
+    answer:
+      "Typically three things: AI agents that complete multi-step tasks, AI chatbots for customer support and sales, and AI automation that connects email, WhatsApp, CRM and ERP so work moves without manual copying. We start with one workflow that has a clear business case, prove it, then expand.",
+  },
+  {
+    question: "What is the difference between an AI agent and an AI chatbot?",
+    answer:
+      "An AI chatbot answers questions in a conversation. An AI agent can also take actions across your systems, such as checking an order in your ERP, updating the CRM and sending a WhatsApp confirmation. Many businesses start with a chatbot and add agent actions once the basics work.",
+  },
 ];

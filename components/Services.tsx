@@ -281,7 +281,7 @@ export const Services = () => {
               </span>
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed">
-              We provide specialized technology consulting, custom software, and <Link href="/sap-ams-support" className="text-brand-terracotta hover:underline font-semibold">SAP AMS support services</Link> designed to scale with your business. Click on a service to explore our full capabilities.
+              SoftClinch is an IT services company in Chennai. We provide technology consulting, custom software, and <Link href="/sap-ams-support" className="text-brand-terracotta hover:underline font-semibold">SAP AMS support services</Link> designed to scale with your business. Click on a service to explore our full capabilities.
             </p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}

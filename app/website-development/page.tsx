@@ -70,6 +70,11 @@ const websiteFaq = [
     answer:
       "Yes. Post-launch support and ongoing maintenance can be included in your proposal, with the duration, coverage and charges clearly defined.",
   },
+  {
+    question: "Are you a web design company as well as a website development company?",
+    answer:
+      "Yes. Our Chennai team handles web design (layout, branding and user experience) and website development (build, speed, SEO setup and launch) as one project, so you deal with one team from first draft to go-live.",
+  },
 ];
 
 export const metadata = buildMetadata({
@@ -117,8 +122,8 @@ export default function WebsiteDevelopmentPage() {
       <WebsiteDevelopment faqs={websiteFaq} />
       <RelatedReading
         slugs={[
+          "how-to-choose-website-development-company-chennai",
           "google-ai-search-seo-business-websites",
-          "google-ai-rd-innovations-business-websites",
           "digital-marketing-get-more-leads-customers-sales-online",
         ]}
       />

@@ -5,6 +5,241 @@ import type { BlogPost } from "./blog";
 
 export const DECEMBER_2026_POSTS: BlogPost[] = [
   {
+    id: "23",
+    slug: "how-to-choose-website-development-company-chennai",
+    title: "How to Choose a Website Development Company in Chennai: 12 Questions to Ask",
+    excerpt:
+      "Before you hire a website development company in Chennai, ask these 12 questions about ownership, speed, SEO, enquiries, data protection and support, and learn what really drives website development cost in India.",
+    image: "/blog/choose-website-development-company.webp",
+    category: "Custom Development",
+    author: "SoftClinch Consulting Services",
+    publishedDate: "2026-12-07",
+    readTime: 7,
+    metaTitle: "How to Choose a Website Development Company in Chennai",
+    metaDescription:
+      "12 questions to ask before hiring a website development company in Chennai: ownership, speed, SEO, DPDP-ready forms, support, cost drivers and red flags.",
+    keywords: [
+      "website development company in Chennai",
+      "web design company in Chennai",
+      "how to choose a website development company",
+      "website development cost in India",
+      "business website development",
+      "website designers in Chennai",
+    ],
+    content: `# How to Choose a Website Development Company in Chennai: 12 Questions to Ask
+
+**By SoftClinch Consulting Services** | 7 min read
+
+![12 questions to ask a website development company](/blog/choose-website-development-company.webp)
+
+Your website is usually the first thing a buyer checks after hearing your name. Chennai has hundreds of options, from freelancers to large web design companies, and most of them show attractive portfolios. The differences show up later: slow pages, enquiries that never arrive, or a domain you discover you don't control.
+
+These 12 questions help you compare website development companies on what actually matters after launch.
+
+## First, Be Clear on What You Need
+
+Most business websites fall into one of four types:
+
+- **Brochure website:** who you are, what you do, how to contact you.
+- **Lead generation website:** service pages built to rank on Google and turn visitors into enquiries.
+- **Ecommerce website:** an online store with catalogue, cart, payments and order updates.
+- **Web application:** portals, dashboards or booking systems with logins and workflows.
+
+Knowing which one you need keeps quotes comparable, because each type takes very different effort.
+
+## 12 Questions to Ask a Website Development Company
+
+### 1. Can I see live websites you built, and test them?
+
+Screenshots are not enough. Open three of their recent sites on your phone, click through the menus and submit a contact form. Run a page through Google PageSpeed Insights to see how fast it loads on mobile.
+
+### 2. Who will own the domain, hosting and code?
+
+The domain should be registered in your company's name, and you should have admin access to hosting, the CMS and analytics. Get ownership and handover written into the proposal.
+
+### 3. How fast will the site load on a phone?
+
+Most of your visitors will be on mobile. Ask what speed targets they work to (Google's Core Web Vitals are the standard) and how they handle images, fonts and scripts.
+
+### 4. What SEO is included at launch?
+
+At a minimum: a unique title and description for every page, a clear heading structure, an XML sitemap, structured data, Google Search Console set up, and redirects from your old URLs if you are replacing a site. Without redirects, a redesign can wipe out the rankings you already have.
+
+### 5. Who writes the content?
+
+Many projects stall waiting for text and photos. Agree early whether you supply content, the agency writes it, or you share the work, and when it is due.
+
+### 6. Can my team update the site without a developer?
+
+If you will add blog posts, offers or job openings, ask for a demo of the editing screens before you sign.
+
+### 7. How will enquiries reach us?
+
+Forms, WhatsApp buttons, email notifications and CRM connections should all be tested before launch. Ask how you will know if a form stops working.
+
+### 8. Are the forms ready for India's DPDP Act?
+
+Contact forms collect personal data. Ask how the site will show a consent notice, state the purpose and handle data retention. Our [DPDP Act checklist for websites and forms](/blog/dpdp-act-compliance-websites-forms-whatsapp-2027/) explains what to look for.
+
+### 9. How is the site secured and backed up?
+
+Ask about HTTPS, software updates, spam protection on forms, backups and how quickly they can restore the site if something goes wrong.
+
+### 10. What happens after launch?
+
+Clarify what support covers, how fast they respond, and what changes cost once the project is closed.
+
+### 11. Is the scope fixed, and how are payments split?
+
+A good proposal lists pages, features, integrations and review rounds, with payments tied to milestones rather than paid mostly upfront.
+
+### 12. What will the timeline look like?
+
+Timelines depend as much on your content and feedback as on the developers. Ask for a week-by-week plan with the points where you need to review and approve.
+
+## What Drives Website Development Cost in India
+
+Website development cost in India varies widely because projects vary widely. The main factors are:
+
+- **Number of pages and templates** to design and build.
+- **Custom design or a ready theme.**
+- **Content:** whether copywriting, photography or translations are included.
+- **Integrations:** WhatsApp, CRM, payment gateways, booking systems or ERP.
+- **Ecommerce:** catalogue size, payment and shipping setup, and order automation.
+- **Ongoing costs:** hosting, maintenance, security updates and support.
+
+When you compare quotes, compare them against the same scope. A low quote often leaves out content, SEO setup, integrations or post-launch support.
+
+## Red Flags to Watch For
+
+- The domain is registered in the agency's name, not yours.
+- Promises of "guaranteed number one on Google".
+- No written proposal or scope, only a price.
+- You won't get access to analytics or Search Console.
+- A ready-made theme presented as a custom design.
+- Unclear costs once the site is live.
+
+## How SoftClinch Builds Websites
+
+SoftClinch is a [website development and web design company in Chennai](/website-development/) building fast, SEO-ready business websites and WooCommerce stores for companies across India. Every proposal sets out scope, ownership and access, handover deliverables and post-launch support before work starts, and launch includes on-page SEO, structured data and tested enquiry routing to email and WhatsApp.
+
+## Frequently Asked Questions
+
+### How long does it take to build a business website?
+
+It depends on the number of pages, content readiness and review rounds. Agree a week-by-week plan with your developer before work starts.
+
+### Should I choose a freelancer or a website development company?
+
+A freelancer can suit a small brochure site. A company is usually safer when you need design, development, SEO and ongoing support from one accountable team.
+
+### Do I need a new website or a redesign of my current one?
+
+If the current site is slow, hard to update or not generating enquiries, a redesign is often worth it. Keep your existing URLs, or redirect them, so you don't lose rankings.
+`,
+  },
+  {
+    id: "24",
+    slug: "custom-erp-vs-off-the-shelf-erp-india",
+    title: "Custom ERP vs Off-the-Shelf ERP vs SAP Business One: What Fits a Growing Indian Business?",
+    excerpt:
+      "Spreadsheets, accounting software and WhatsApp groups only scale so far. Compare off-the-shelf ERP, SAP Business One and custom ERP development, plus the hybrid option many companies miss.",
+    image: "/blog/custom-erp-vs-off-the-shelf.webp",
+    category: "Custom Development",
+    author: "SoftClinch Consulting Services",
+    publishedDate: "2026-12-07",
+    readTime: 8,
+    metaTitle: "Custom ERP vs Off-the-Shelf ERP: Which Fits Your Business?",
+    metaDescription:
+      "Compare custom ERP development, off-the-shelf ERP and SAP Business One for growing Indian businesses: process fit, cost profile, GST updates and upgrades.",
+    keywords: [
+      "custom ERP development",
+      "ERP software development company",
+      "custom ERP vs off-the-shelf ERP",
+      "SAP Business One vs custom ERP",
+      "ERP software for small business India",
+      "ERP software Chennai",
+    ],
+    content: `# Custom ERP vs Off-the-Shelf ERP vs SAP Business One: What Fits a Growing Indian Business?
+
+**By SoftClinch Consulting Services** | 8 min read
+
+![Custom ERP, off-the-shelf ERP, SAP Business One and the hybrid option](/blog/custom-erp-vs-off-the-shelf.webp)
+
+Most growing companies in India run on a mix of accounting software, spreadsheets and WhatsApp groups. It works until orders, plants, branches or people multiply. Then stock figures stop matching, month-end close takes longer, and nobody trusts the reports.
+
+At that point the question is not whether you need an ERP, but which kind. This guide compares the three main routes and a fourth that many companies overlook.
+
+## The Three Main Options
+
+- **Off-the-shelf ERP:** a packaged product, often cloud-based, that you configure rather than code. You adapt your processes to the software.
+- **SAP Business One:** SAP's ERP for small and mid-size companies, sold and implemented through SAP partners. It is packaged software with room for add-ons and configuration.
+- **Custom ERP:** software built around your own processes, owned by you, usually developed in modules.
+
+## Side-by-Side Comparison
+
+| | Off-the-shelf ERP | SAP Business One | Custom ERP |
+| --- | --- | --- | --- |
+| **Fit to your processes** | You adapt to the product | Good for standard processes, extended with add-ons | Built around how you work |
+| **Time to go live** | Fastest | Moderate | Longest, but can go live module by module |
+| **Cost profile** | Subscription or licence, low build cost | Licences plus implementation partner | Higher build cost, no per-user licence for your own code |
+| **Statutory updates (GST, e-invoicing)** | Vendor updates the product | Updates through SAP and your partner | Your development partner must maintain them |
+| **Integrations** | Limited to what the product supports | Broad, through APIs and add-ons | Anything you specify |
+| **Main risk** | Workarounds when processes don't fit | Add-on sprawl and licence costs as you grow | Depends heavily on the development partner |
+
+## When Off-the-Shelf ERP Is the Right Choice
+
+Choose a packaged ERP if your processes are close to industry standard, you want to go live quickly, and you are happy to change how some things are done. Trading, distribution and service businesses often fit well.
+
+## When SAP Business One Makes Sense
+
+SAP Business One suits companies that want a recognised ERP with strong finance, inventory and production functions, a large partner ecosystem, and room to add industry add-ons. Choose the implementation partner carefully: the quality of the setup matters as much as the software.
+
+## When Custom ERP Development Makes Sense
+
+Custom ERP is worth considering when:
+
+- Your core process is unusual, such as job-work, multi-stage manufacturing or industry-specific quality checks.
+- Packaged ERPs would need so many workarounds that users would go back to spreadsheets.
+- You need customer, dealer or vendor portals tightly linked to operations.
+- Per-user licence costs would become large as you add staff.
+
+The trade-off is ownership. With custom ERP, statutory changes, security updates and new features are your responsibility, through your development partner.
+
+## The Hybrid Option Many Companies Miss
+
+You don't have to choose one extreme. Many companies run a standard ERP for finance and inventory, then build custom applications around it: a customer portal, a mobile app for field staff, a production tracking screen, or WhatsApp updates triggered by ERP events. The standard core stays upgradeable, and the custom layer handles what makes your business different.
+
+## Seven Questions to Decide
+
+1. Which of our processes are standard, and which are genuinely different?
+2. How many users will we have in three years?
+3. Who will keep GST, e-invoicing and e-way bill changes up to date?
+4. Which systems must the ERP connect to?
+5. Do we need portals or mobile apps for customers, dealers or field staff?
+6. How much can we spend upfront, and how much every year?
+7. Who will support the system after go-live?
+
+## How SoftClinch Helps
+
+SoftClinch works on both sides of this decision. Our [ERP and enterprise software development](/services/enterprise-software/) team builds custom ERP modules, portals and legacy modernisation, and our [SAP implementation and consulting](/services/sap-consulting/) practice works with SAP-based ERP. That means we can recommend the route that fits your business rather than the one we happen to sell.
+
+## Frequently Asked Questions
+
+### Is custom ERP more expensive than off-the-shelf ERP?
+
+Upfront, usually yes. Over several years it can be comparable, because you avoid per-user licences, but you take on maintenance and statutory updates through your development partner.
+
+### Can we start with off-the-shelf ERP and add custom software later?
+
+Yes. This hybrid approach is common: keep a standard ERP core and build custom portals, apps or automations around it as needs grow.
+
+### How long does a custom ERP project take?
+
+It depends on the number of modules and integrations. Delivering in modules, starting with the process that causes the most pain, gets value sooner and reduces risk.
+`,
+  },
+  {
     id: "22",
     slug: "what-is-sap-ams",
     title: "What Is SAP AMS? Support Levels, SLAs and Pricing Models Explained",
