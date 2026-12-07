@@ -7,6 +7,7 @@ import { ChevronDown, ChevronRight, MessageSquare, Globe, Cpu, Database, BarChar
 import { assetPath } from '@/lib/asset';
 import { reviews } from '@/lib/reviews';
 import { trackCtaClick, trackDemoRequest, trackWhatsAppClick } from '@/lib/analytics';
+import IndustryRide, { RIDE_STAGES_NINE } from '@/components/IndustryRide';
 
 const Hero = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -1153,6 +1154,7 @@ export const Home = () => {
       <CoreServices />
       <ProductAuthority />
       <Process />
+      <IndustryRide basePath={assetPath('/industry-ride')} stages={RIDE_STAGES_NINE} hasTallFrames={false} ctaHref={assetPath('/contact/')} eyebrow="From crash to one road" />
       <Industries />
       <WhySoftClinch />
       <Testimonials />
