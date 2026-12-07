@@ -78,7 +78,7 @@ const heroSlides = [
     tag: "Custom Business Software",
     badge: "Serving Businesses Across Tamil Nadu",
     badgeIcon: MapPin,
-    title: "Custom Software & App Development for Growing Businesses",
+    title: "Custom Software & App Development Company in Chennai",
     subtitle: "Your Business Has a Problem. We Can Build the Solution.",
     description:
       "SoftClinch engineers custom software and application development solutions from Chennai for growing businesses across Tamil Nadu and India. We build tailored SaaS platforms, internal tools, customer portals, and mobile apps for companies that have outgrown off-the-shelf software and need secure, scalable systems aligned with their operational workflows.",

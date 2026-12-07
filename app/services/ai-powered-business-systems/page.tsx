@@ -9,9 +9,9 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
 const canonicalPath = aiPoweredBusinessSystemsSeo.slug;
-const title = "AI Automation & AI Agent Development, Chennai | SoftClinch";
+const title = "AI Development Company: AI Agents & Automation | SoftClinch";
 const description =
-  "Automate repetitive workflows and customer communication with custom AI agents and business systems in Chennai. Book a free AI discovery call.";
+  "AI development company in Chennai building AI agents, AI chatbots and workflow automation for growing businesses across India. Book a free AI discovery call.";
 
 export const metadata = buildMetadata({
   title,

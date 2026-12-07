@@ -169,7 +169,7 @@ export function CustomCommerceLanding() {
           <div className="max-w-xl">
             <SectionBadge>CUSTOM COMMERCE ENGINEERING</SectionBadge>
             <h1 className="mt-6 text-4xl font-black leading-[1.08] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-              Custom eCommerce Development in Chennai &amp; India
+              Ecommerce Website Development in Chennai &amp; India
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-slate-600 sm:text-xl font-bold text-brand-navy">
               Your eCommerce Business Has Grown. Has Your Technology?

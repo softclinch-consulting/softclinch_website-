@@ -6,9 +6,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib
 import { digitalMarketingFaq } from "@/lib/faqs";
 
 const canonicalPath = "/digital-marketing";
-const title = "Digital Marketing Agency in Chennai: SEO & Ads | SoftClinch";
+const title = "Digital Marketing Agency & SEO Company, Chennai | SoftClinch";
 const description =
-  "Digital marketing agency in Chennai for B2B leads: SEO, GEO, AEO, Google Ads & Meta Ads. Outrank competitors. Get a free marketing audit.";
+  "Digital marketing agency and SEO company in Chennai for B2B leads: SEO, AI SEO (GEO and AEO), Google Ads and Meta Ads, with tracking you can verify.";
 
 export const metadata = buildMetadata({
   title,

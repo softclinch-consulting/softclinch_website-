@@ -6,9 +6,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib
 import { whatsappAutomationFaq } from "@/lib/faqs";
 
 const canonicalPath = "/inaiwazhi-whatsapp-automation";
-const title = "WhatsApp Business API Provider in Chennai | Inaiwazhi";
+const title = "WhatsApp Automation & Business API Integration | Inaiwazhi";
 const description =
-  "Official WhatsApp Business API provider in Chennai. Automate lead qualification, alerts & support with Meta Cloud API and CRM sync. Book a demo.";
+  "WhatsApp automation on the official WhatsApp Business API: lead follow-up, alerts, chatbots and CRM or SAP integration, built by SoftClinch in Chennai.";
 
 export const metadata = buildMetadata({
   title,

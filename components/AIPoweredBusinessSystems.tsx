@@ -360,7 +360,7 @@ export function AIPoweredBusinessSystems() {
               </div>
               
               <h1 className="mt-6 text-3xl sm:text-4xl lg:text-5xl font-display font-black leading-tight text-slate-950 tracking-tight">
-                AI Business Automation & Custom AI Agents
+                AI Agent Development & AI Automation for Business
               </h1>
               
               <p className="mt-6 text-lg sm:text-xl leading-relaxed text-slate-600 font-normal">

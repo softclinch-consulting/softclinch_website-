@@ -4,9 +4,9 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
-const title = "Enterprise IT & SAP Services in Chennai | SoftClinch";
+const title = "IT Services Company in Chennai: SAP, Software, AI | SoftClinch";
 const description =
-  "Accelerate enterprise growth with SAP consulting, AMS support, custom apps & digital growth services in Chennai. Explore our services today.";
+  "IT services company in Chennai: SAP consulting and AMS, custom software, AI automation, websites and digital marketing for growing businesses across India.";
 
 export const metadata = buildMetadata({
   title,

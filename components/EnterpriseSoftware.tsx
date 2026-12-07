@@ -422,7 +422,7 @@ export function EnterpriseSoftware() {
                 AI applications, enterprise software, automation, and eCommerce systems
               </div>
               <h1 className="max-w-5xl text-4xl font-display font-bold tracking-tight text-slate-955 md:text-5xl lg:text-6xl leading-tight">
-                Custom Enterprise Software & SaaS Development
+                ERP, Enterprise Software & SaaS Development
               </h1>
               <p className="mt-6 max-w-4xl text-base sm:text-lg leading-relaxed text-slate-600 font-medium">
                 SoftClinch delivers custom enterprise software and SaaS development from its Chennai engineering team. We architect secure cloud-native platforms, ERP extensions, CRM systems, and workflow automation for growing enterprises across India needing robust software tailored to complex operations, multi-user permissions, and scalable business processes.
@@ -472,7 +472,7 @@ export function EnterpriseSoftware() {
             Our Core Focus
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-955 leading-tight">
-            Enterprise AI Solutions & Custom Software Development Company
+            Enterprise Software & ERP Development Company
           </h2>
           <p className="mt-6 text-base sm:text-lg leading-relaxed text-slate-600 font-medium">
             We specialize in AI-powered custom application development that helps businesses streamline workflows, automate repetitive operations, improve customer engagement, and scale efficiently.
@@ -689,14 +689,14 @@ export function EnterpriseSoftware() {
         </div>
       </section>
 
-      {/* Frequently Searched Business Solutions */}
+      {/* Business Solutions We Build */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 border-t border-slate-200/80">
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
           <span className="inline-flex rounded-full border border-brand-terracotta/15 bg-brand-terracotta/5 px-4 py-2 text-xs font-black uppercase tracking-[0.2em] text-brand-terracotta mb-4">
             Solutions
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-955 leading-tight">
-            Frequently Searched Business Solutions
+            Business Solutions We Build
           </h2>
         </div>
 

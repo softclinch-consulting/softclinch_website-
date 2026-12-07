@@ -5,9 +5,9 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
 const canonicalPath = "/services/enterprise-software";
-const title = "Enterprise Software Development in Chennai | SoftClinch";
+const title = "ERP & Enterprise Software Development Company | SoftClinch";
 const description =
-  "Modernize legacy infrastructure with scalable enterprise software in Chennai. Cloud-native architectures & ERP integrations. Talk to our team.";
+  "ERP and enterprise software development for growing companies: custom ERP, SaaS platforms, legacy application modernization and SAP integration, from Chennai.";
 
 const enterpriseFaq = [
   {

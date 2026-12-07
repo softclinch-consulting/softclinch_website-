@@ -63,7 +63,7 @@ export const DigitalMarketing = () => {
               </motion.div>
 
               <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6 font-display">
-                Digital Marketing &amp; SEO in{" "}
+                Digital Marketing Agency &amp; SEO Company in{" "}
                 <span className="bg-gradient-to-r from-brand-navy to-brand-terracotta bg-clip-text text-transparent">
                   Chennai &amp; India
                 </span>

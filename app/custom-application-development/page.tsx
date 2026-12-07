@@ -15,11 +15,11 @@ import { customDevelopmentFaq } from "@/lib/faqs";
 const canonicalPath = "/custom-application-development/";
 
 // High-Intent Search Query Meta Title (≤60 chars)
-const title = "Custom Software Development Company in Chennai | SoftClinch";
+const title = "Custom Software & App Development in Chennai | SoftClinch";
 
 // High-Intent Search Query Meta Description (≤155 chars)
 const description =
-  "Build scalable web, mobile & cloud SaaS applications in Chennai. Modernize workflows with secure custom software. Request a project proposal.";
+  "Custom software development company in India, based in Chennai: web apps, mobile apps, customer portals and internal tools built around how your business works.";
 
 // High-Intent Search Query Clusters (Commercial, Transactional & Local Tamil Nadu Intent for Maximum Clicks)
 const highIntentKeywords = [

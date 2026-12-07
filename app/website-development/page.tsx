@@ -5,9 +5,9 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib
 import { buildMetadata } from "@/lib/seo";
 
 const canonicalPath = "/website-development/";
-const title = "Website Development Company in Chennai | SoftClinch";
+const title = "Website Development & Design Company in Chennai | SoftClinch";
 const description =
-  "SEO-ready business websites and WooCommerce stores, built by a Chennai team for businesses across India. Chat on WhatsApp for a quick quote.";
+  "Website development and web design company in Chennai: fast, SEO-ready business websites and WooCommerce stores for companies across India. Get a quote.";
 
 const websiteFaq = [
   {

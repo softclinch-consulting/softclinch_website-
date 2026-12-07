@@ -234,7 +234,7 @@ export function WebsiteDevelopment({ faqs }: WebsiteDevelopmentProps) {
               transition={{ duration: 0.6, delay: 0.08 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight leading-[1.12] mb-6"
             >
-              Website Development in{" "}
+              Website Development Company in{" "}
               <span className="bg-gradient-to-r from-orange-200 via-orange-300 to-amber-100 bg-clip-text text-transparent">
                 Chennai &amp; India
               </span>
