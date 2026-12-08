@@ -7,6 +7,7 @@ import { ChevronDown, ChevronRight, MessageSquare, Globe, Cpu, Database, BarChar
 import { assetPath } from '@/lib/asset';
 import { reviews } from '@/lib/reviews';
 import { trackCtaClick, trackDemoRequest, trackWhatsAppClick } from '@/lib/analytics';
+import { homepageFaq } from '@/lib/faqs';
 
 const Hero = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -21,7 +22,7 @@ const Hero = () => {
           Mid-Size Enterprises
         </>
       ),
-      subtitle: "Accelerate business operations with SLA-driven SAP AMS support, S/4HANA migrations, ECC rollouts, and enterprise system integration — Chennai & Global.",
+      subtitle: "Accelerate business operations with SLA-driven SAP consulting services, SAP AMS support, S/4HANA migrations, ECC rollouts, and enterprise system integration — Chennai & Global.",
       image: "/sap_consulting_hero_v2.webp",
       tag: "SAP Consulting & AMS",
       accent: "#A23B2A"
@@ -1048,41 +1049,14 @@ const Testimonials = () => {
 const FAQ = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  const faqs = [
-    {
-      q: "Do you provide SAP AMS support in Chennai?",
-      a: "Yes. SoftClinch provides SLA-driven SAP AMS support, S/4HANA migrations, ECC rollouts, and functional consulting across Chennai, India, and global locations with 24x7 coverage."
-    },
-    {
-      q: "What core technology services does SoftClinch offer?",
-      a: "We specialize in SAP consulting and AMS support, custom web and mobile application engineering, high-performance website development, custom eCommerce, and performance digital marketing."
-    },
-    {
-      q: "What is Inaiwazhi WhatsApp automation?",
-      a: "Inaiwazhi is SoftClinch's enterprise communication platform powered by the official Meta Cloud API, enabling broadcast campaigns, CRM webhook integrations, and automated customer support workflows."
-    },
-    {
-      q: "Can SoftClinch integrate custom applications with enterprise SAP systems?",
-      a: "Yes. Our engineering practice specializes in connecting custom web applications, customer portals, and WhatsApp messaging pipelines with SAP S/4HANA, ECC, and relational databases."
-    },
-    {
-      q: "What are your support SLAs and response times?",
-      a: "We deliver structured SLA frameworks with defined response windows (L1 to L4 support tiers) tailored to enterprise business criticality, from Priority 1 critical incidents to Priority 4 standard requests."
-    },
-    {
-      q: "Where is SoftClinch located, and how can we schedule an assessment?",
-      a: "Our corporate office is located at 30, 53rd St, Ashok Nagar, Chennai 600083. You can call +91 94456 79878 or submit our consultation form to book an assessment."
-    }
-  ];
-
-  const leftColumnFaqs = faqs.slice(0, 3);
-  const rightColumnFaqs = faqs.slice(3, 6);
+  const leftColumnFaqs = homepageFaq.slice(0, 3);
+  const rightColumnFaqs = homepageFaq.slice(3, 6);
 
   const FAQItem = ({
     faq,
     index,
   }: {
-    faq: (typeof faqs)[number];
+    faq: (typeof homepageFaq)[number];
     index: number;
   }) => {
     const isOpen = openIndex === index;
@@ -1094,7 +1068,7 @@ const FAQ = () => {
           aria-controls={`faq-answer-${index}`}
           className="w-full p-6 text-left flex items-center justify-between gap-4 focus:outline-none"
         >
-          <span className="font-bold text-slate-900 leading-tight">{faq.q}</span>
+          <span className="font-bold text-slate-900 leading-tight">{faq.question}</span>
           <ChevronDown
             className={`flex-shrink-0 text-slate-400 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
             size={20}
@@ -1110,7 +1084,7 @@ const FAQ = () => {
         >
           <div className="overflow-hidden">
             <div className="px-6 pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-50 pt-4">
-              {faq.a}
+              {faq.answer}
             </div>
           </div>
         </div>

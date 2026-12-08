@@ -396,6 +396,10 @@ export const BlogDetail = ({ slug }: BlogDetailProps) => {
                     <img
                       src={relatedPost.image}
                       alt={relatedPost.title}
+                      width={1200}
+                      height={675}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4">
@@ -504,7 +508,7 @@ function parseMarkdownToHtml(markdown: string): string {
       if (match) {
         const alt = match[1];
         const src = match[2];
-        html += `<figure class="my-10"><img src="${src}" alt="${alt}" class="w-full rounded-2xl shadow-xl border border-slate-200/80 object-cover" />${alt ? `<figcaption class="mt-2.5 text-center text-xs text-slate-500 font-medium">${alt}</figcaption>` : ''}</figure>`;
+        html += `<figure class="my-10"><img src="${src}" alt="${alt}" width="1200" height="800" loading="lazy" decoding="async" class="w-full h-auto rounded-2xl shadow-xl border border-slate-200/80 object-cover" />${alt ? `<figcaption class="mt-2.5 text-center text-xs text-slate-500 font-medium">${alt}</figcaption>` : ''}</figure>`;
       }
     }
     // Code blocks

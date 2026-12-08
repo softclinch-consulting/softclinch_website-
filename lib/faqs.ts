@@ -267,3 +267,75 @@ export const enterpriseSoftwareFaq: FaqItem[] = [
       "Yes. We assess the existing system, keep the data and business rules that matter, and rebuild it in stages on a modern web or cloud platform, so daily operations are not disrupted during the move.",
   },
 ];
+
+export const homepageFaq: FaqItem[] = [
+  {
+    question: "Do you provide SAP AMS support in Chennai?",
+    answer:
+      "Yes. SoftClinch provides SLA-driven SAP AMS support, S/4HANA migrations, ECC rollouts, and functional consulting across Chennai, India, and global locations with 24x7 coverage.",
+  },
+  {
+    question: "What core technology services does SoftClinch offer?",
+    answer:
+      "We specialize in SAP consulting and AMS support, custom web and mobile application engineering, high-performance website development, custom eCommerce, and performance digital marketing.",
+  },
+  {
+    question: "What is Inaiwazhi WhatsApp automation?",
+    answer:
+      "Inaiwazhi is SoftClinch's enterprise communication platform powered by the official Meta Cloud API, enabling broadcast campaigns, CRM webhook integrations, and automated customer support workflows.",
+  },
+  {
+    question: "Can SoftClinch integrate custom applications with enterprise SAP systems?",
+    answer:
+      "Yes. Our engineering practice specializes in connecting custom web applications, customer portals, and WhatsApp messaging pipelines with SAP S/4HANA, ECC, and relational databases.",
+  },
+  {
+    question: "What are your support SLAs and response times?",
+    answer:
+      "We deliver structured SLA frameworks with defined response windows (L1 to L4 support tiers) tailored to enterprise business criticality, from Priority 1 critical incidents to Priority 4 standard requests.",
+  },
+  {
+    question: "Where is SoftClinch located, and how can we schedule an assessment?",
+    answer:
+      "Our corporate office is located at 30, 53rd St, Ashok Nagar, Chennai 600083. You can call +91 94456 79878 or submit our consultation form to book an assessment.",
+  },
+];
+
+export const customCommerceFaq: FaqItem[] = [
+  {
+    question: "Can you build a completely tailored commerce platform?",
+    answer:
+      "Yes. We can build a commerce platform around your business workflows, integrations, and operational requirements.",
+  },
+  {
+    question: "Can you improve our existing Shopify or WooCommerce store?",
+    answer:
+      "Yes. We can improve speed, UX, workflows, orders, integrations, and customer experience without replacing everything unnecessarily.",
+  },
+  {
+    question: "Can you connect our website with ERP or CRM?",
+    answer:
+      "Yes. We can connect eCommerce with ERP, CRM, inventory, payment, shipping, and other business systems.",
+  },
+  {
+    question: "Can you automate WhatsApp communication?",
+    answer:
+      "Yes. WhatsApp workflows can be used for updates, order support, lead follow-up, notifications, and customer communication.",
+  },
+  {
+    question: "Can AI be added to an existing commerce system?",
+    answer:
+      "Yes. AI can be used to improve product discovery, customer support, recommendations, lead qualification, and repetitive operational tasks.",
+  },
+  {
+    question: "Do you work with businesses outside Chennai?",
+    answer:
+      "Yes. We work with businesses across Tamil Nadu and India.",
+  },
+  {
+    question: "Should our ecommerce website be built on WooCommerce or as a custom platform?",
+    answer:
+      "WooCommerce suits most small and mid-size stores and is quicker to launch. A custom ecommerce build suits stores with complex pricing, B2B ordering, large catalogues or deep ERP integration. We recommend one after reviewing your catalogue, order volume and integrations.",
+  },
+];
+

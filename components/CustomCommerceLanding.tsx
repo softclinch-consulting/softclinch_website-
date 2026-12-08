@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight, ChevronDown, MapPin, MessageSquareText, Sparkles } from "lucide-react";
 import { assetPath } from "@/lib/asset";
 import { trackCtaClick, trackWhatsAppClick } from "@/lib/analytics";
+import { customCommerceFaq } from "@/lib/faqs";
 
 const solutions = [
   {
@@ -49,39 +50,6 @@ const solutions = [
   },
 ] as const;
 
-const faqs = [
-  {
-    question: "Can you build a completely tailored commerce platform?",
-    answer:
-      "Yes. We can build a commerce platform around your business workflows, integrations, and operational requirements.",
-  },
-  {
-    question: "Can you improve our existing Shopify or WooCommerce store?",
-    answer:
-      "Yes. We can improve speed, UX, workflows, orders, integrations, and customer experience without replacing everything unnecessarily.",
-  },
-  {
-    question: "Can you connect our website with ERP or CRM?",
-    answer:
-      "Yes. We can connect eCommerce with ERP, CRM, inventory, payment, shipping, and other business systems.",
-  },
-  {
-    question: "Can you automate WhatsApp communication?",
-    answer:
-      "Yes. WhatsApp workflows can be used for updates, order support, lead follow-up, notifications, and customer communication.",
-  },
-  {
-    question: "Can AI be added to an existing commerce system?",
-    answer:
-      "Yes. AI can be used to improve product discovery, customer support, recommendations, lead qualification, and repetitive operational tasks.",
-  },
-  {
-    question: "Do you work with businesses outside Chennai?",
-    answer:
-      "Yes. We work with businesses across Tamil Nadu and India.",
-  },
-] as const;
-
 const trustPoints = [
   "10+ Years Engineering",
   "150+ Enterprise Projects",
@@ -91,11 +59,6 @@ const trustPoints = [
   "Automation",
   "AI",
   "Integrations",
-  {
-    question: "Should our ecommerce website be built on WooCommerce or as a custom platform?",
-    answer:
-      "WooCommerce suits most small and mid-size stores and is quicker to launch. A custom ecommerce build suits stores with complex pricing, B2B ordering, large catalogues or deep ERP integration. We recommend one after reviewing your catalogue, order volume and integrations.",
-  },
 ];
 
 const processSteps = [
@@ -180,7 +143,7 @@ export function CustomCommerceLanding() {
               Your eCommerce Business Has Grown. Has Your Technology?
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-700">
-              SoftClinch delivers custom eCommerce development and commerce engineering services from Chennai for growing brands across India. We build headless commerce platforms, custom B2B portals, and ERP/CRM integrations for businesses that have outgrown off-the-shelf templates and need tailored checkouts, inventory synchronisation, and automated WhatsApp order communication.
+              SoftClinch is an ecommerce website development company in Chennai, building custom online stores and commerce engineering systems for growing brands across India. We build headless commerce platforms, custom B2B portals, and ERP/CRM integrations for businesses that have outgrown off-the-shelf templates and need tailored checkouts, inventory synchronisation, and automated WhatsApp order communication.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <ButtonPrimary href="/contact" className="rounded-full px-7 py-4 text-base">Book a Free eCommerce Consultation</ButtonPrimary>
@@ -677,19 +640,31 @@ export function CustomCommerceLanding() {
           </div>
 
           <div className="space-y-3">
-            {faqs.map((faq, index) => (
-              <div key={faq.question} className="rounded-[22px] border border-blue-200 bg-white">
-                <button
-                  type="button"
-                  onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left"
-                >
-                  <span className="text-lg font-bold text-slate-900">{faq.question}</span>
-                  <ChevronDown className={`h-5 w-5 min-w-5 text-[#8ef5a6] transition ${openFaq === index ? "rotate-180" : ""}`} />
-                </button>
-                {openFaq === index && <div className="px-5 pb-5 text-base leading-relaxed text-slate-600">{faq.answer}</div>}
-              </div>
-            ))}
+            {customCommerceFaq.map((faq, index) => {
+              const isOpen = openFaq === index;
+              return (
+                <div key={faq.question} className="rounded-[22px] border border-blue-200 bg-white">
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaq(isOpen ? null : index)}
+                    aria-expanded={isOpen}
+                    className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left"
+                  >
+                    <span className="text-lg font-bold text-slate-900">{faq.question}</span>
+                    <ChevronDown className={`h-5 w-5 min-w-5 text-[#8ef5a6] transition ${isOpen ? "rotate-180" : ""}`} />
+                  </button>
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity] duration-300 ease-in-out ${
+                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <div className="px-5 pb-5 text-base leading-relaxed text-slate-600">{faq.answer}</div>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

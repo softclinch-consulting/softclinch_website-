@@ -56,7 +56,10 @@ export function RelatedReading({
                 <img
                   src={post.image}
                   alt={post.title}
+                  width={1200}
+                  height={675}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition duration-300 hover:scale-105"
                 />
               </div>

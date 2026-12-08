@@ -353,7 +353,7 @@ export const SAPConsultingServices = () => {
                   alt="SAP Consulting Services"
                   width={600}
                   height={400}
-                  loading="lazy"
+                  priority
                   className="absolute inset-0 w-full h-full object-cover z-10"
                 />
 

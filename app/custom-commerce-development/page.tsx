@@ -1,8 +1,9 @@
 import { buildMetadata } from "@/lib/seo";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
-import { breadcrumbJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { CustomCommerceLanding } from "@/components/CustomCommerceLanding";
 import { RelatedReading } from "@/components/RelatedReading";
+import { customCommerceFaq } from "@/lib/faqs";
 
 const title = "Ecommerce Website Development Company, Chennai | SoftClinch";
 const description =
@@ -47,6 +48,7 @@ export default function CustomCommerceDevelopmentPage() {
             { name: "Services", path: "/services" },
             { name: "Custom eCommerce Development", path: "/custom-commerce-development" },
           ]),
+          faqJsonLd(customCommerceFaq),
         ]}
       />
       <CustomCommerceLanding />
