@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { Blog } from "@/components/Blog";
 import { buildMetadata } from "@/lib/seo";
@@ -47,6 +48,33 @@ export default function BlogPage() {
         ]}
       />
       <Blog />
+      {/*
+        The Blog component pages through posts with client-side buttons, so
+        search engines only find the first few posts in the HTML. This list
+        links every post in plain HTML so all of them stay crawlable.
+      */}
+      <section aria-labelledby="all-articles-heading" className="pb-24 bg-slate-50/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            id="all-articles-heading"
+            className="text-xl sm:text-2xl font-bold font-display text-slate-900 mb-6"
+          >
+            All articles
+          </h2>
+          <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
+            {blogPosts.map((post) => (
+              <li key={post.slug} className="text-sm leading-relaxed">
+                <Link
+                  href={`/blog/${post.slug}/`}
+                  className="text-slate-700 hover:text-brand-navy hover:underline"
+                >
+                  {post.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
     </>
   );
 }
