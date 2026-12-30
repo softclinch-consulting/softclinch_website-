@@ -38,6 +38,9 @@
   ],
   "exclude": [
     "node_modules",
-    "works"
+    "works",
+    "code",
+    "code (1)",
+    "code (2)"
   ]
 }
