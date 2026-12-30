@@ -1,5 +1,6 @@
 import { OurWorksStory } from "@/components/OurWorksStory";
 import { ProjectsGallery } from "@/components/ProjectsGallery";
+import { CustomApplicationsGallery } from "@/components/CustomApplicationsGallery";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -14,6 +15,7 @@ export default function OurWorksPage() {
     <>
       <OurWorksStory />
       <ProjectsGallery />
+      <CustomApplicationsGallery />
     </>
   );
 }

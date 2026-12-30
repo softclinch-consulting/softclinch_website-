@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --color-base: #0a0a0b;
+  --color-panel: #141416;
+  --color-raised: #1c1c1f;
+  --color-line: #2a2a2e;
+  --color-ink: #f5f3ee;
+  --color-muted: #a1a1a6;
+  --color-leaf: #34c46a;
+  --color-gold: #f2b33d;
+  --color-teal: #3bb3a0;
+  --color-alert: #ff7377;
+}
+
+@keyframes route {
+  from { stroke-dashoffset: 190; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  to { background-position: -200% 0; }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+  body { @apply bg-base font-sans text-ink text-sm; }
+  :where(.bg-leaf, .bg-gold) { color: var(--color-base); }
+  button:not(:disabled) { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--color-leaf);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

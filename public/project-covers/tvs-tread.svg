@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="92" y1="48" x2="1094" y2="722" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10171D"/>
+      <stop offset="1" stop-color="#202A31"/>
+    </linearGradient>
+    <linearGradient id="tire" x1="721" y1="174" x2="1039" y2="579" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49535A"/>
+      <stop offset=".55" stop-color="#20282D"/>
+      <stop offset="1" stop-color="#101519"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="168" y1="205" x2="681" y2="581" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6CC72"/>
+      <stop offset="1" stop-color="#D98737"/>
+    </linearGradient>
+    <filter id="glow" x="630" y="74" width="580" height="600" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v760H0z"/>
+  <circle cx="920" cy="374" r="264" fill="#E9A54B" fill-opacity=".1" filter="url(#glow)"/>
+  <path d="M0 626h1200v134H0z" fill="#0B1014"/>
+  <path d="M0 627h1200" stroke="#465159" stroke-opacity=".55"/>
+  <g opacity=".26" stroke="#718089" stroke-width="2"><path d="M42 0v626M112 0v626M1090 0v626M1160 0v626"/><path d="M0 130h1200M0 205h1200"/></g>
+  <rect x="73" y="80" width="573" height="588" rx="24" fill="#0B1319" stroke="#48545C"/>
+  <text x="112" y="132" fill="#F5C76C" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">TVS TREAD</text>
+  <text x="112" y="177" fill="#F5F7F8" font-family="Arial,sans-serif" font-size="29" font-weight="700">Workshop control</text>
+  <text x="112" y="204" fill="#9DAAB1" font-family="Arial,sans-serif" font-size="13">Tyre casing · Production · Gate flow</text>
+  <rect x="112" y="233" width="495" height="91" rx="14" fill="#17232A" stroke="#2B3A43"/>
+  <circle cx="156" cy="278" r="22" fill="#F2B94F" fill-opacity=".15"/>
+  <path d="M156 263v30M141 278h30" stroke="#F2B94F" stroke-width="3" stroke-linecap="round"/>
+  <text x="194" y="270" fill="#9EABB2" font-family="Arial,sans-serif" font-size="12">ACTIVE CASINGS</text>
+  <text x="194" y="302" fill="#F6F8F8" font-family="Arial,sans-serif" font-size="25" font-weight="700">148 in workflow</text>
+  <rect x="112" y="346" width="495" height="278" rx="14" fill="#121C22" stroke="#2B3A43"/>
+  <text x="138" y="382" fill="#E9EFF1" font-family="Arial,sans-serif" font-size="16" font-weight="700">Production stages</text>
+  <path d="M161 422v157" stroke="#3C4A52" stroke-width="3" stroke-linecap="round"/>
+  <g><circle cx="161" cy="429" r="10" fill="#F2B94F"/><circle cx="161" cy="479" r="10" fill="#F2B94F"/><circle cx="161" cy="529" r="10" fill="#5B6B73"/><circle cx="161" cy="579" r="10" fill="#3B4850"/></g>
+  <g font-family="Arial,sans-serif"><text x="188" y="434" fill="#F4F6F7" font-size="14" font-weight="700">Receiving &amp; inspection</text><text x="188" y="454" fill="#91A0A7" font-size="11">32 casings checked in</text><text x="188" y="484" fill="#F4F6F7" font-size="14" font-weight="700">Retreading in progress</text><text x="188" y="504" fill="#91A0A7" font-size="11">24 on the workshop floor</text><text x="188" y="534" fill="#C4CDD1" font-size="14">Quality check</text><text x="188" y="584" fill="#A0ADB3" font-size="14">Ready for dispatch</text></g>
+  <g transform="translate(862 374)">
+    <circle r="206" fill="#11171B" stroke="#68737A" stroke-width="12"/>
+    <circle r="177" fill="url(#tire)" stroke="#252E33" stroke-width="12"/>
+    <circle r="129" fill="#12191D" stroke="#657079" stroke-width="6"/>
+    <circle r="91" fill="#303A40" stroke="#A3ADB2" stroke-width="4"/>
+    <circle r="24" fill="#13191D" stroke="#F2B94F" stroke-width="5"/>
+    <g stroke="#78848A" stroke-width="12" stroke-linecap="round"><path d="M0-85V-29M0 29v56M-85 0h56M29 0h56M-60-60l40 40M20 20l40 40M60-60 20-20M-20 20l-40 40"/></g>
+    <g stroke="#F2B94F" stroke-opacity=".65" stroke-width="5"><path d="M-145-84l38 22M-166-36l42 11M-168 28l42-6M-145 84l38-22M145-84l-38 22M166-36l-42 11M168 28l-42-6M145 84l-38-22"/></g>
+  </g>
+  <rect x="741" y="627" width="245" height="48" rx="24" fill="#17232A" stroke="#47545B"/>
+  <circle cx="771" cy="651" r="6" fill="#F2B94F"/>
+  <text x="790" y="656" fill="#E8EEF0" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">CASING TRACEABILITY</text>
+</svg>

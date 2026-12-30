@@ -1,0 +1,10 @@
+{
+  "description": "Shop premium toilet-cleaning products, explore their benefits and ingredients, follow practical cleaning guides, and get help through a cinematic, easy-to-use experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

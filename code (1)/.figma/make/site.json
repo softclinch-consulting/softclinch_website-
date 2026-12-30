@@ -1,0 +1,10 @@
+{
+  "description": "Shop fresh groceries, compare deals, and manage delivery from checkout to live tracking in a premium online grocery store for everyday shoppers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

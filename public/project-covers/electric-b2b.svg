@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="34" x2="1102" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081827"/>
+      <stop offset="1" stop-color="#132C3C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="182" y1="124" x2="1035" y2="635" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6C357"/>
+      <stop offset="1" stop-color="#E88132"/>
+    </linearGradient>
+    <filter id="shadow" x="166" y="111" width="1016" height="616" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v760H0z"/>
+  <circle cx="1022" cy="96" r="190" fill="#F2B846" fill-opacity=".12"/>
+  <circle cx="120" cy="684" r="260" fill="#1CB99B" fill-opacity=".12"/>
+  <rect x="198" y="145" width="950" height="540" rx="28" fill="#000" fill-opacity=".45" filter="url(#shadow)"/>
+  <rect x="182" y="124" width="950" height="540" rx="26" fill="#F7F9FA"/>
+  <path fill="#102536" d="M182 150a26 26 0 0 1 26-26h149v540H208a26 26 0 0 1-26-26V150Z"/>
+  <path d="m221 171 12-27 12 27h-8l-4-10-4 10h-8Z" fill="url(#accent)"/>
+  <text x="254" y="170" fill="#F5F8FA" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">ELECTRIC</text>
+  <g fill="#A8BAC5" font-family="Arial,sans-serif" font-size="13">
+    <text x="222" y="226">Overview</text><text x="222" y="273">Catalog</text><text x="222" y="320">Orders</text><text x="222" y="367">Customers</text><text x="222" y="414">Sales team</text>
+  </g>
+  <g fill="#F5BD4A">
+    <circle cx="205" cy="221" r="4"/><circle cx="205" cy="268" r="4"/><circle cx="205" cy="315" r="4"/><circle cx="205" cy="362" r="4"/><circle cx="205" cy="409" r="4"/>
+  </g>
+  <text x="397" y="183" fill="#122638" font-family="Arial,sans-serif" font-size="26" font-weight="700">Operations control tower</text>
+  <text x="397" y="209" fill="#71818B" font-family="Arial,sans-serif" font-size="13">Electrical supply · Orders · Inventory</text>
+  <rect x="397" y="233" width="210" height="95" rx="14" fill="#fff" stroke="#DFE6E9"/>
+  <rect x="622" y="233" width="210" height="95" rx="14" fill="#fff" stroke="#DFE6E9"/>
+  <rect x="847" y="233" width="250" height="95" rx="14" fill="#fff" stroke="#DFE6E9"/>
+  <text x="417" y="262" fill="#71818B" font-family="Arial,sans-serif" font-size="12">TODAY'S ORDERS</text>
+  <text x="417" y="305" fill="#142B3A" font-family="Arial,sans-serif" font-size="35" font-weight="700">128</text>
+  <text x="642" y="262" fill="#71818B" font-family="Arial,sans-serif" font-size="12">AWAITING DISPATCH</text>
+  <text x="642" y="305" fill="#142B3A" font-family="Arial,sans-serif" font-size="35" font-weight="700">24</text>
+  <text x="867" y="262" fill="#71818B" font-family="Arial,sans-serif" font-size="12">CATALOG STATUS</text>
+  <text x="867" y="305" fill="#142B3A" font-family="Arial,sans-serif" font-size="24" font-weight="700">Stock synced</text>
+  <rect x="397" y="349" width="700" height="274" rx="16" fill="#fff" stroke="#DFE6E9"/>
+  <text x="421" y="385" fill="#142B3A" font-family="Arial,sans-serif" font-size="17" font-weight="700">Recent B2B orders</text>
+  <text x="421" y="424" fill="#84929B" font-family="Arial,sans-serif" font-size="11" font-weight="700">ORDER</text>
+  <text x="584" y="424" fill="#84929B" font-family="Arial,sans-serif" font-size="11" font-weight="700">CUSTOMER</text>
+  <text x="803" y="424" fill="#84929B" font-family="Arial,sans-serif" font-size="11" font-weight="700">ITEMS</text>
+  <text x="954" y="424" fill="#84929B" font-family="Arial,sans-serif" font-size="11" font-weight="700">STATUS</text>
+  <g stroke="#EDF0F1"><path d="M421 439h652M421 492h652M421 545h652M421 598h652"/></g>
+  <g fill="#263B48" font-family="Arial,sans-serif" font-size="13"><text x="421" y="473">EL-2048</text><text x="584" y="473">Metro Electricals</text><text x="803" y="473">18 products</text><text x="421" y="526">EL-2047</text><text x="584" y="526">Brightline Traders</text><text x="803" y="526">9 products</text><text x="421" y="579">EL-2046</text><text x="584" y="579">Sree Power House</text><text x="803" y="579">26 products</text></g>
+  <rect x="946" y="452" width="93" height="26" rx="13" fill="#FFF1D4"/><text x="964" y="470" fill="#A86C0B" font-family="Arial,sans-serif" font-size="11" font-weight="700">PROCESSING</text>
+  <rect x="946" y="505" width="80" height="26" rx="13" fill="#E3F5EC"/><text x="966" y="523" fill="#24835D" font-family="Arial,sans-serif" font-size="11" font-weight="700">READY</text>
+  <rect x="946" y="558" width="80" height="26" rx="13" fill="#E3F5EC"/><text x="966" y="576" fill="#24835D" font-family="Arial,sans-serif" font-size="11" font-weight="700">READY</text>
+</svg>

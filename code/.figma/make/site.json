@@ -1,0 +1,10 @@
+{
+  "description": "Shop premium men’s fashion, manage your cart and simulated checkout, track orders, and access customer and admin tools in one ecommerce experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
