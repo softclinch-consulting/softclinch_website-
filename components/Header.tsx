@@ -12,6 +12,7 @@ export const Header = () => {
     const [scrolled, setScrolled] = useState(false);
     const [expandedMobileNav, setExpandedMobileNav] = useState<string | null>(null);
     const pathname = usePathname();
+    const isOurWorks = pathname.replace(/\/+$/, '') === '/our-works';
 
     useEffect(() => {
         const handleScroll = () => {
@@ -40,6 +41,7 @@ export const Header = () => {
         },
         { name: 'Enterprise', path: '/services/enterprise-software' },
         { name: 'Inaiwazhi', path: '/inaiwazhi-whatsapp-automation' },
+        { name: 'Our Works', path: '/our-works' },
         { name: 'Blog', path: '/blog' },
         { name: 'Contact', path: '/contact' },
     ];
@@ -54,7 +56,7 @@ export const Header = () => {
 
     return (
         <header
-            className={` fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled
+            className={` fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled || isOurWorks
                 ? "bg-white backdrop-blur-md shadow-sm py-4"
                 : "bg-transparent py-9"
                 }`}
@@ -122,7 +124,7 @@ export const Header = () => {
                                 href="/contact"
                                 className="bg-brand-navy text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-brand-navy/90 transition-all shadow-md hover:shadow-lg"
                             >
-                                Request Consultation
+                                {isOurWorks ? 'Discuss Your Project' : 'Request Consultation'}
                             </Link>
                         </div>
                     </nav>
@@ -212,7 +214,7 @@ export const Header = () => {
                                     className="w-full bg-brand-navy text-white py-4 rounded-xl text-center font-bold block"
                                     onClick={() => setIsOpen(false)}
                                 >
-                                    Request Consultation
+                                    {isOurWorks ? 'Discuss Your Project' : 'Request Consultation'}
                                 </Link>
                             </div>
                         </div>

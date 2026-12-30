@@ -1,0 +1,10 @@
+{
+  "description": "Explore SoftClinch’s enterprise software, SaaS, and AI automation projects through an immersive, interactive portfolio built for businesses seeking digital solutions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

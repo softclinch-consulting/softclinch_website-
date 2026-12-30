@@ -96,6 +96,7 @@ export const Footer = () => {
                                 { name: 'About Us', path: '/about' },
                                 { name: 'Services', path: '/services' },
                                 { name: 'Enterprise', path: '/services/enterprise-software' },
+                                { name: 'Our Works', path: '/our-works' },
                                 { name: 'Blog', path: '/blog' },
                                 { name: 'Contact', path: '/contact' },
                             ].map((link) => (
