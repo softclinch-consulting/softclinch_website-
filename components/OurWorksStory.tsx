@@ -189,14 +189,20 @@ export function OurWorksStory() {
   const jumpTo = (index: number) => {
     anchors.current[index]?.scrollIntoView({ behavior: still ? "instant" : "smooth", block: "start" });
   };
-  const next = chapter === chapters.length - 1 ? 0 : chapter + 1;
+  const moveForward = () => {
+    if (chapter === chapters.length - 1) {
+      document.getElementById("projects")?.scrollIntoView({ behavior: still ? "instant" : "smooth", block: "start" });
+      return;
+    }
+    jumpTo(chapter + 1);
+  };
 
   return (
     <section
       ref={track}
       aria-label="One Enquiry, Folded: SoftClinch project story"
       className="relative -mt-[132px] h-[900dvh] bg-[#FFD9C7]"
-      style={{ fontFamily: 'var(--font-familjen-grotesk), var(--font-geist-sans), Arial, sans-serif' }}
+      style={{ fontFamily: 'var(--font-geist-sans), Arial, sans-serif' }}
     >
       {chapters.map((entry, index) => (
         <div
@@ -326,14 +332,14 @@ export function OurWorksStory() {
           <div className="flex min-h-[76px] items-center justify-between gap-3 border-t border-[#251D19]/25 sm:min-h-[86px]">
             <button
               type="button"
-              onClick={() => jumpTo(next)}
+              onClick={moveForward}
               className="pointer-events-auto group flex min-h-11 items-center gap-2 text-xs font-bold sm:gap-3 sm:text-sm"
             >
               <span className="grid size-10 shrink-0 place-items-center rounded-full border border-current transition-colors group-hover:bg-[#251D19] group-hover:text-white sm:size-11">
-                <ArrowDown size={16} className={chapter === 2 ? "rotate-180" : ""} aria-hidden="true" />
+                <ArrowDown size={16} aria-hidden="true" />
               </span>
-              <span className="hidden sm:inline">{chapter === 2 ? "Back to start" : "Scroll to unfold"}</span>
-              <span className="sr-only sm:hidden">{chapter === 2 ? "Back to start" : "Go to next chapter"}</span>
+              <span className="hidden sm:inline">{chapter === 2 ? "View projects" : "Scroll to unfold"}</span>
+              <span className="sr-only sm:hidden">{chapter === 2 ? "View projects" : "Go to next chapter"}</span>
             </button>
 
             <nav aria-label="Story clock: jump to a chapter" className="pointer-events-auto flex items-center gap-1 sm:absolute sm:left-1/2 sm:-translate-x-1/2 sm:gap-3">

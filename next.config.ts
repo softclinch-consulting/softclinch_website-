@@ -57,6 +57,63 @@ const nextConfig: NextConfig = {
         destination: "/terms-of-use/",
         permanent: true,
       },
+      // Old site URLs that Google still requests and that returned 404
+      // (Search Console "Not found (404)" report, Dec 2026).
+      {
+        source: "/home",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/faqs",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/portfolio",
+        destination: "/case-studies/",
+        permanent: true,
+      },
+      {
+        source: "/seo-services",
+        destination: "/digital-marketing/",
+        permanent: true,
+      },
+      {
+        source: "/google-ads-management",
+        destination: "/digital-marketing/",
+        permanent: true,
+      },
+      {
+        source: "/social-media-marketing",
+        destination: "/digital-marketing/",
+        permanent: true,
+      },
+      {
+        source: "/digital-marketing-landing-page",
+        destination: "/digital-marketing/",
+        permanent: true,
+      },
+      {
+        source: "/wordpress-development",
+        destination: "/website-development/",
+        permanent: true,
+      },
+      {
+        source: "/ui-ux-design",
+        destination: "/website-development/",
+        permanent: true,
+      },
+      {
+        source: "/ecommerce-development",
+        destination: "/custom-commerce-development/",
+        permanent: true,
+      },
+      {
+        source: "/shopify-development",
+        destination: "/custom-commerce-development/",
+        permanent: true,
+      },
     ];
   },
 };

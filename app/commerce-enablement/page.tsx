@@ -5,9 +5,9 @@ import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 
 const canonicalPath = "/commerce-enablement";
-const title = "eCommerce Consulting & 90-Day Growth Plan | SoftClinch";
+const title = "Ecommerce Consultant & Growth Consulting | SoftClinch";
 const description =
-  "Accelerate store revenue with conversion rate optimization (CRO), marketing analytics & technical audits. Get your custom 90-day eCommerce growth roadmap!";
+  "Ecommerce consultant for Indian brands: conversion rate optimisation, analytics and technical audits, turned into a 90-day growth plan for your store.";
 
 export const metadata = buildMetadata({
   title,

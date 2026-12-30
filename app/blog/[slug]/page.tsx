@@ -2,8 +2,14 @@ import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { BlogDetail } from "@/components/BlogDetail";
 import { buildMetadata } from "@/lib/seo";
 import { blogPosts } from "@/lib/blog";
-import { breadcrumbJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, blogPostingJsonLd } from "@/lib/schema";
 import { SITE_NAME, getSiteUrl } from "@/lib/site";
+
+/** Social preview image: a 1200x630 JPG generated from the post's hero image (public/og/). */
+function ogImageForPost(image: string) {
+  const name = image.split("/").pop()?.replace(/\.[a-z]+$/i, "");
+  return name ? `/og/${name}.jpg` : undefined;
+}
 
 interface BlogPostPageProps {
   params: Promise<{
@@ -28,6 +34,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
     description: post.metaDescription,
     keywords: post.keywords,
     canonicalPath: `/blog/${slug}`,
+    image: ogImageForPost(post.image),
   });
 }
 
@@ -61,34 +68,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     <>
       <SeoJsonLd
         data={[
-          {
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            headline: post.title,
+          blogPostingJsonLd({
+            title: post.title,
             description: post.metaDescription,
+            url: blogUrl,
             image: postImage,
             datePublished: post.publishedDate,
-            author: {
-              "@type": "Organization",
-              name: post.author,
-              url: siteUrl,
-            },
-            publisher: {
-              "@type": "Organization",
-              name: SITE_NAME,
-              url: siteUrl,
-              logo: {
-                "@type": "ImageObject",
-                url: `${siteUrl}/logo.png`,
-              },
-            },
-            mainEntityOfPage: {
-              "@type": "WebPage",
-              "@id": blogUrl,
-            },
-            keywords: post.keywords.join(", "),
-            url: blogUrl,
-          },
+            dateModified: post.dateModified || post.publishedDate,
+            author: post.author,
+          }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
             { name: "Blog", path: "/blog" },

@@ -21,4 +21,9 @@ export const commerceEnablementFaq: FaqItem[] = [
     answer:
       "No. We identify improvement opportunities and create a structured roadmap to improve ecommerce performance and execution.",
   },
+  {
+    question: "What does an ecommerce consultant do?",
+    answer:
+      "An ecommerce consultant reviews your store, traffic, conversion rate, product pages, checkout and marketing data, finds what is holding sales back, and gives you a prioritised plan. SoftClinch turns that review into a 90-day growth plan and can also implement the fixes.",
+  },
 ];

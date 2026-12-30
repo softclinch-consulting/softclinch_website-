@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 
 export default function CommerceCustomPage() {
-  redirect("/custom-commerce-development");
+  permanentRedirect("/custom-commerce-development/");
 }

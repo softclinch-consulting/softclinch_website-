@@ -1,12 +1,13 @@
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { WebsiteDevelopment } from "@/components/WebsiteDevelopment";
+import { RelatedReading } from "@/components/RelatedReading";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 const canonicalPath = "/website-development/";
-const title = "Website Development Company in Chennai & India | SoftClinch";
+const title = "Website Development & Design Company in Chennai | SoftClinch";
 const description =
-  "Fast, SEO-ready business websites and WooCommerce stores for small businesses and growing enterprises across India. Chennai-based team. Chat with us on WhatsApp for a quick quote.";
+  "Website development and web design company in Chennai: fast, SEO-ready business websites and WooCommerce stores for companies across India. Get a quote.";
 
 const websiteFaq = [
   {
@@ -69,12 +70,31 @@ const websiteFaq = [
     answer:
       "Yes. Post-launch support and ongoing maintenance can be included in your proposal, with the duration, coverage and charges clearly defined.",
   },
+  {
+    question: "Are you a web design company as well as a website development company?",
+    answer:
+      "Yes. Our Chennai team handles web design (layout, branding and user experience) and website development (build, speed, SEO setup and launch) as one project, so you deal with one team from first draft to go-live.",
+  },
 ];
 
 export const metadata = buildMetadata({
   title,
   description,
+  ogTitle: "High-Performance Business Web Development | Chennai",
+  ogDescription:
+    "Fast, mobile-first business websites engineered for top Core Web Vitals, Google search visibility and lead conversion. Get in touch with us.",
+  twitterTitle: title,
+  twitterDescription:
+    "Modern, high-converting business websites engineered with Next.js and SEO in Chennai.",
   canonicalPath,
+  keywords: [
+    "website development company Chennai",
+    "web development company Chennai",
+    "website design Chennai",
+    "ecommerce website development",
+    "WooCommerce development",
+    "Next.js development",
+  ],
 });
 
 export default function WebsiteDevelopmentPage() {
@@ -100,6 +120,13 @@ export default function WebsiteDevelopmentPage() {
         ]}
       />
       <WebsiteDevelopment faqs={websiteFaq} />
+      <RelatedReading
+        slugs={[
+          "how-to-choose-website-development-company-chennai",
+          "google-ai-search-seo-business-websites",
+          "digital-marketing-get-more-leads-customers-sales-online",
+        ]}
+      />
     </>
   );
 }

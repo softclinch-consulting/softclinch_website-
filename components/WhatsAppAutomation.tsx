@@ -38,6 +38,7 @@ import {
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
 import { whatsappAutomationFaq } from "@/lib/faqs";
+import { trackDemoRequest, trackWhatsAppClick, trackCtaClick } from "@/lib/analytics";
 import { siteConfig } from "@/lib/siteConfig";
 
 const WhatsAppCampaignsWithoutManualWorkSection = () => {
@@ -322,16 +323,21 @@ export const WhatsAppAutomation = () => {
                 Enterprise WhatsApp Automation & Business Communication
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-slate-900 mb-6 leading-tight">
-                Inaiwazhi: Enterprise WhatsApp &amp; Workflow Automation Platform
+                Inaiwazhi: WhatsApp Business API &amp; Automation Platform
               </h1>
               <p className="text-lg sm:text-xl text-slate-600 mb-8 leading-relaxed">
-                Connect your customers, sales teams, operations, and ERP systems into one seamless communication layer. Built on the official Meta WhatsApp Business API for scalable, automated business interactions.
+                SoftClinch provides the Inaiwazhi WhatsApp automation platform from Chennai, built on the official Meta WhatsApp Business API. We deliver automated customer support, broadcast marketing, ERP/CRM event triggers, and conversational chatbots for businesses across India that need reliable, high-volume customer communication without manual messaging delays.
               </p>
               <div className="flex gap-4 flex-wrap">
                 <a
                   href={siteConfig.getWhatsAppUrl("Hi SoftClinch, I would like to book a demo of the Inaiwazhi platform")}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-location="inaiwazhi_hero_demo"
+                  onClick={() => {
+                    trackDemoRequest({ cta_location: "inaiwazhi_hero_demo", cta_text: "Book Free Demo" });
+                    trackWhatsAppClick({ cta_location: "inaiwazhi_hero_demo", cta_text: "Book Free Demo" });
+                  }}
                   className="bg-emerald-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-emerald-500 transition-all shadow-lg shadow-emerald-950/20 inline-flex items-center gap-2 text-base"
                 >
                   <MessageSquare size={18} className="fill-current" />
@@ -339,13 +345,14 @@ export const WhatsAppAutomation = () => {
                 </a>
                 <Link
                   href="/contact"
+                  onClick={() => trackCtaClick("Talk to Our Team", "inaiwazhi_hero_cta")}
                   className="border border-slate-300 bg-white text-slate-800 px-8 py-4 rounded-xl font-semibold hover:border-emerald-500 hover:text-emerald-600 transition-all inline-flex items-center text-base"
                 >
                   Talk to Our Team
                 </Link>
               </div>
               <p className="mt-8 max-w-2xl text-xs sm:text-sm leading-6 text-slate-500">
-                Official Meta Cloud API endpoint · Zero ban risk architecture · Enterprise SAP &amp; CRM webhook integrations.
+                Official Meta Cloud API · Built to Meta messaging policies · Enterprise SAP &amp; CRM webhook integrations.
               </p>
             </div>
 

@@ -17,6 +17,7 @@ import { FaqSection } from "@/components/FaqSection";
 import { ServiceMediaPanel } from "@/components/ServiceMediaPanel";
 import { digitalMarketingFaq } from "@/lib/faqs";
 import { reviews } from "@/lib/reviews";
+import { trackCtaClick } from "@/lib/analytics";
 
 const Card = ({ children, className }: { children: React.ReactNode; className: string }) => {
   return <div className={className}>{children}</div>;
@@ -61,21 +62,22 @@ export const DigitalMarketing = () => {
                 AI SEO, GEO, AEO & Performance Marketing
               </motion.div>
 
-              <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
-                AI-Powered Digital Marketing, SEO &{" "}
+              <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6 font-display">
+                Digital Marketing Agency &amp; SEO Company in{" "}
                 <span className="bg-gradient-to-r from-brand-navy to-brand-terracotta bg-clip-text text-transparent">
-                  Performance Growth Solutions
+                  Chennai &amp; India
                 </span>
               </h1>
 
               <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-                Generate qualified leads, increase revenue, and scale faster with SEO, Google Ads, AI search optimization, conversion funnels, automation, and performance marketing strategies built for modern businesses.
+                SoftClinch is a digital marketing agency and SEO company in Chennai, delivering performance-driven marketing for B2B enterprises and growing brands across India. We combine search engine optimization, Google Ads management, Meta Ads, and AI search visibility (GEO/AEO) for businesses wanting to generate qualified sales inquiries, lower customer acquisition costs, and build predictable digital pipelines.
               </p>
 
               <div className="flex gap-4 flex-wrap">
                 <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                   <Link
                     href="/contact"
+                    onClick={() => trackCtaClick("Book Free Growth Consultation", "digital_marketing_hero")}
                     className="bg-brand-navy hover:bg-brand-navy/90 text-white px-8 py-4 text-base rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 flex items-center font-semibold"
                   >
                     Book Free Growth Consultation
@@ -85,6 +87,7 @@ export const DigitalMarketing = () => {
                 <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                   <Link
                     href="/case-studies"
+                    onClick={() => trackCtaClick("View Success Stories", "digital_marketing_hero_case_studies")}
                     className="border-2 border-slate-200 text-slate-700 font-semibold px-8 py-4 text-base rounded-lg hover:bg-slate-50 hover:border-brand-navy transition-all duration-300 inline-flex"
                   >
                     View Success Stories
@@ -107,7 +110,7 @@ export const DigitalMarketing = () => {
               <ServiceMediaPanel
                 title="Growth Campaign Dashboard"
                 subtitle="SEO, paid media, attribution, and conversion performance working together in one decision layer."
-                imageSrc="/digital_marketing_hero_v2.png"
+                imageSrc="/digital_marketing_hero_v2.webp"
                 imageAlt="Digital marketing service preview"
                 points={[
                   "SEO + GEO + AEO strategy",
@@ -123,18 +126,18 @@ export const DigitalMarketing = () => {
             {[
               {
                 icon: TrendingUp,
-                title: "140%",
-                description: "Average ROI Growth",
+                title: "Google & Meta Ads",
+                description: "Search and social campaigns run end to end",
               },
               {
                 icon: Target,
-                title: "2X",
-                description: "Increase in Qualified Leads",
+                title: "B2B Leads",
+                description: "Campaigns built around qualified enquiries",
               },
               {
                 icon: BarChart,
-                title: "28%",
-                description: "Lower Customer Acquisition Cost",
+                title: "GA4 Tracking",
+                description: "Conversion tracking you can verify",
               },
               {
                 icon: Search,

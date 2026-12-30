@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { Globe, Cpu, Database, ChevronRight, ArrowRight, CheckCircle, Zap, Users, Code, Smartphone, Cloud, Building2, MessageSquare } from 'lucide-react';
+import { trackCtaClick } from '@/lib/analytics';
 
 const ServiceCard = ({ title, description, icon: Icon, path, index }: any) => (
   <motion.div
@@ -108,6 +109,7 @@ const CaseStudyBlock = ({ title, description, image, results, index }: any) => (
     <div className="flex-1">
       <h3 className="text-3xl font-display font-bold text-slate-900 mb-6">{title}</h3>
       <p className="text-slate-600 leading-relaxed mb-8 text-lg">{description}</p>
+      {results.length > 0 && (
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
         {results.map((result: any, idx: number) => (
           <div key={idx} className="text-center p-4 bg-white/50 backdrop-blur-sm rounded-xl border border-slate-200/50">
@@ -116,6 +118,7 @@ const CaseStudyBlock = ({ title, description, image, results, index }: any) => (
           </div>
         ))}
       </div>
+      )}
     </div>
   </motion.div>
 );
@@ -130,15 +133,33 @@ export const Services = () => {
     },
     {
       title: "SAP AMS Support",
-      description: "Expert guidance and operational support for SAP implementation, migration, and application management services.",
+      description: "SLA-backed Application Management Services (L1–L4 support), continuous incident resolution, system enhancements, and performance optimization.",
       icon: Database,
       path: "/sap-ams-support"
+    },
+    {
+      title: "Enterprise Software",
+      description: "Custom enterprise software, SaaS platforms, and cloud-native applications engineered for scale and reliability.",
+      icon: Building2,
+      path: "/services/enterprise-software"
     },
     {
       title: "Custom App Development",
       description: "Engineering robust, scalable software solutions including SaaS platforms, web apps, and mobile applications.",
       icon: Cpu,
       path: "/custom-application-development"
+    },
+    {
+      title: "Website Development",
+      description: "Fast, secure, SEO-ready business websites built on Next.js and modern stacks designed for conversions and visibility.",
+      icon: Globe,
+      path: "/website-development"
+    },
+    {
+      title: "Custom Ecommerce Development",
+      description: "High-converting custom eCommerce stores, multi-channel commerce architectures, and seamless ERP/inventory integrations.",
+      icon: Code,
+      path: "/custom-commerce-development"
     },
     {
       title: "AI-Powered Business Systems",
@@ -157,12 +178,6 @@ export const Services = () => {
       description: "Data-driven performance marketing focused on measurable ROI, SEO, GEO, and AEO strategies for modern search landscapes.",
       icon: Globe,
       path: "/digital-marketing"
-    },
-    {
-      title: "Enterprise Software",
-      description: "Custom enterprise software, SaaS platforms, and cloud-native applications engineered for scale and reliability.",
-      icon: Building2,
-      path: "/services/enterprise-software"
     }
   ];
 
@@ -198,8 +213,8 @@ export const Services = () => {
       title: "Enterprise-Grade Solutions",
       description: "Built for scale with robust architecture, security, and performance optimization.",
       metrics: [
-        { value: "99.9%", label: "Uptime SLA" },
-        { value: "24/7", label: "Support" }
+        { value: "L1–L4", label: "Support Tiers" },
+        { value: "24/7", label: "SLA Support" }
       ]
     },
     {
@@ -207,14 +222,14 @@ export const Services = () => {
       description: "Iterative approach with regular feedback loops and rapid deployment cycles.",
       metrics: [
         { value: "2-4", label: "Week Sprints" },
-        { value: "50+", label: "Projects" }
+        { value: "150+", label: "Projects" }
       ]
     },
     {
       title: "Cross-Platform Expertise",
       description: "Full-stack development across web, mobile, and cloud platforms.",
       metrics: [
-        { value: "15+", label: "Technologies" },
+        { value: "10+", label: "Years Experience" },
         { value: "100%", label: "Responsive" }
       ]
     }
@@ -222,26 +237,16 @@ export const Services = () => {
 
   const caseStudies = [
     {
-      // TODO: Add real client name/industry for this case study
-      title: "E-commerce Platform Transformation",
-      description: "Complete digital overhaul for a retail client, resulting in 300% increase in online sales and improved customer experience.",
-      image: "/custom_app_dev_hero.png",
-      results: [
-        { value: "300%", label: "Sales Growth" },
-        { value: "50%", label: "Faster Load Times" },
-        { value: "95%", label: "Customer Satisfaction" }
-      ]
+      title: "Enterprise Commerce Platform Overhaul",
+      description: "Complete digital overhaul for a retail client, modernizing store architecture and optimizing catalog discovery.",
+      image: "/custom_app_dev_hero.webp",
+      results: [] as { value: string; label: string }[] // add real, client-approved results here
     },
     {
-      // TODO: Add real client name/industry for this case study
-      title: "SAP Implementation Success",
-      description: "End-to-end SAP deployment for manufacturing company, streamlining operations and reducing costs by 40%.",
-      image: "/sap_consulting_hero.png",
-      results: [
-        { value: "40%", label: "Cost Reduction" },
-        { value: "60%", label: "Process Efficiency" },
-        { value: "99%", label: "System Accuracy" }
-      ]
+      title: "Manufacturing SAP S/4HANA Migration",
+      description: "End-to-end SAP deployment for manufacturing client, streamlining core supply chain workflows and system accuracy.",
+      image: "/sap_consulting_hero_v2.webp",
+      results: [] as { value: string; label: string }[] // add real, client-approved results here
     }
   ];
 
@@ -256,7 +261,7 @@ export const Services = () => {
         {/* Hero Image Background */}
         <div className="absolute right-0 top-1/2 transform -translate-y-1/2 w-1/2 h-full opacity-10">
           <img
-            src="/digital_marketing_hero.png"
+            src="/digital_marketing_hero.webp"
             alt="Services Hero"
             className="w-full h-full object-cover"
           />
@@ -270,13 +275,13 @@ export const Services = () => {
             className="text-center max-w-4xl mx-auto"
           >
             <h1 className="text-6xl lg:text-7xl font-display font-bold text-slate-900 mb-8 leading-tight">
-              Enterprise Consulting &<br />
+              IT Consulting &<br />
               <span className="bg-gradient-to-r from-brand-navy to-brand-terracotta bg-clip-text text-transparent">
-                Engineering Services
+                Engineering Services in Chennai
               </span>
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed">
-              We provide specialized technology consulting, custom software, and <Link href="/sap-ams-support" className="text-brand-terracotta hover:underline font-semibold">SAP AMS support services</Link> designed to scale with your business. Click on a service to explore our full capabilities.
+              SoftClinch is an IT services company in Chennai. We provide technology consulting, custom software, and <Link href="/sap-ams-support" className="text-brand-terracotta hover:underline font-semibold">SAP AMS support services</Link> designed to scale with your business. Click on a service to explore our full capabilities.
             </p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -428,7 +433,10 @@ export const Services = () => {
               Let's discuss how our enterprise solutions can drive your digital transformation and accelerate growth.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
-              <Link href="/contact">
+              <Link
+                href="/contact"
+                onClick={() => trackCtaClick("Get Started Today", "services_hub_cta")}
+              >
                 <motion.div
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}

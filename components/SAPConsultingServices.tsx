@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   Users,
   Target,
@@ -29,6 +30,7 @@ import {
 import { assetPath } from "@/lib/asset";
 import { FaqSection } from "@/components/FaqSection";
 import { sapConsultingFaq } from "@/lib/faqs";
+import { trackCtaClick } from "@/lib/analytics";
 
 // FadeInSection component for scroll-based animations
 const FadeInSection = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
@@ -76,14 +78,14 @@ const floatVariants = (yOffset: number, duration: number): any => ({
 
 const ClientLogos = () => {
   const clients = [
-    { name: 'Prenora Investment Holding', logoPath: '/client-logos/sc-clients-001.jpg', bg: 'bg-white' },
-    { name: 'Rane', logoPath: '/client-logos/sc-clients-002.jpg', bg: 'bg-white' },
-    { name: 'NTT DATA', logoPath: '/client-logos/sc-clients-003.jpg', bg: 'bg-white' },
-    { name: 'Fujitsu', logoPath: '/client-logos/sc-clients-004.jpg', bg: 'bg-white' },
-    { name: 'Star Eltech', logoPath: '/client-logos/sc-clients-005.jpg', bg: 'bg-white' },
+    { name: 'Prenora Investment Holding', logoPath: '/client-logos/sc-clients-001.webp', bg: 'bg-white' },
+    { name: 'Rane', logoPath: '/client-logos/sc-clients-002.webp', bg: 'bg-white' },
+    { name: 'NTT DATA', logoPath: '/client-logos/sc-clients-003.webp', bg: 'bg-white' },
+    { name: 'Fujitsu', logoPath: '/client-logos/sc-clients-004.webp', bg: 'bg-white' },
+    { name: 'Star Eltech', logoPath: '/client-logos/sc-clients-005.webp', bg: 'bg-white' },
     // TODO: Replace with verified real client names once confirmed with client permissions
-    { name: 'Digitide', logoPath: '/client-logos/client-logo-007.jpeg', bg: 'bg-white' },
-    { name: 'Stobay', logoPath: '/client-logos/client-logo-008.jpeg', bg: 'bg-white' },
+    { name: 'Digitide', logoPath: '/client-logos/client-logo-007.webp', bg: 'bg-white' },
+    { name: 'Stobay', logoPath: '/client-logos/client-logo-008.webp', bg: 'bg-white' },
   ];
 
   return (
@@ -111,9 +113,12 @@ const ClientLogos = () => {
                 aria-hidden={index >= clients.length ? "true" : undefined}
                 className="flex min-w-[180px] items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 px-6 py-5"
               >
-                <img
+                <Image
                   src={assetPath(client.logoPath)}
-                  alt={client.name}
+                  alt={index >= clients.length ? "" : client.name}
+                  width={112}
+                  height={56}
+                  loading="lazy"
                   className="h-14 w-28 object-contain"
                 />
               </div>
@@ -178,7 +183,7 @@ export const SAPConsultingServices = () => {
       subTitle: "KPI Focus",
       bullets: [
         "Incident Resolution Time: SLA adherence for ticket closure",
-        "System Uptime: Ensuring 99.9% availability",
+        "System Uptime: Ensuring high availability",
         "User Satisfaction: Regular feedback from business users",
         "Process Optimization Metrics: Reduction in order processing time, invoice accuracy"
       ],
@@ -201,7 +206,7 @@ export const SAPConsultingServices = () => {
       ],
       challenge: "Inefficient inventory management and process bottlenecks.",
       solution: "Implemented SAP ERP for real-time inventory tracking, financial automation, and supply chain optimization.",
-      result: "Increased operational efficiency by 30%, enhanced reporting, and seamless process integration."
+      result: "Improved operational efficiency, enhanced reporting, and seamless process integration."
     },
     {
       title: "Reliable SAP AMS Support for Business Continuity",
@@ -217,7 +222,7 @@ export const SAPConsultingServices = () => {
       ],
       challenge: "Frequent SAP downtimes affecting production and service delivery.",
       solution: "Implemented a proactive monitoring system with regular performance tuning and security enhancements.",
-      result: "99.9% system uptime, faster response times, and improved business operations."
+      result: "More stable SAP operations, faster response times, and improved business continuity."
     }
   ];
 
@@ -267,9 +272,9 @@ export const SAPConsultingServices = () => {
                 variants={itemVariants}
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-navy leading-[1.12] font-display"
               >
-                SAP Consulting <br />
+                SAP Implementation Partner &amp; <br />
                 <span className="text-brand-terracotta">
-                  Implementation & Rollout
+                  S/4HANA Consulting in India
                 </span>
               </motion.h1>
 
@@ -277,7 +282,7 @@ export const SAPConsultingServices = () => {
                 variants={itemVariants}
                 className="text-lg text-slate-600 leading-relaxed font-semibold"
               >
-                Maximize the value of your SAP investments. We deliver end-to-end implementation, rollout, and optimization services tailored for enterprise growth.
+                SoftClinch is an SAP implementation partner for mid-size companies, delivering end-to-end SAP S/4HANA implementation and rollout services from Chennai. Our consultants specialize in business process optimization, S/4HANA migration, global rollouts, and multi-system integration for enterprise organizations across India that require structured ERP deployments, predictable timelines, and measurable return on investment.
               </motion.p>
 
               {/* Quick Module Tags */}
@@ -312,18 +317,20 @@ export const SAPConsultingServices = () => {
                 variants={itemVariants}
                 className="flex flex-wrap gap-4 pt-2"
               >
-                <a
-                  href="#services-pillars"
-                  className="bg-brand-navy text-white hover:bg-[#081b33] px-6 py-3 rounded-full font-bold text-sm transition-all shadow-md shadow-brand-navy/15 flex items-center gap-2 group"
+                <Link
+                  href="/contact"
+                  onClick={() => trackCtaClick("Book a Free SAP Assessment", "sap_consulting_hero")}
+                  className="bg-brand-navy text-white hover:bg-[#081b33] px-6 py-3.5 rounded-full font-bold text-sm transition-all shadow-md shadow-brand-navy/15 flex items-center gap-2 group"
                 >
-                  Explore Services
+                  Book a Free SAP Assessment
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </a>
+                </Link>
                 <a
-                  href="#contact-consultation"
-                  className="bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 px-6 py-3 rounded-full font-bold text-sm transition-all"
+                  href="mailto:venkat@softclinch.com?subject=SAP%20Consulting%20Director%20Inquiry"
+                  onClick={() => trackCtaClick("Contact SAP Director", "sap_consulting_hero_director")}
+                  className="bg-white border border-brand-terracotta text-brand-terracotta hover:bg-brand-terracotta/5 px-6 py-3.5 rounded-full font-bold text-sm transition-all"
                 >
-                  Get In Touch
+                  Contact SAP Director
                 </a>
               </motion.div>
             </motion.div>
@@ -341,9 +348,12 @@ export const SAPConsultingServices = () => {
                 transition={{ duration: 0.8, type: "spring" }}
                 className="relative w-full h-[400px] rounded-[2.5rem] border border-slate-200/50 shadow-2xl overflow-hidden bg-slate-900 flex items-center justify-center"
               >
-                <img
-                  src={assetPath("/sap_consulting_hero_v2.png")}
+                <Image
+                  src={assetPath("/sap_consulting_hero_v2.webp")}
                   alt="SAP Consulting Services"
+                  width={600}
+                  height={400}
+                  priority
                   className="absolute inset-0 w-full h-full object-cover z-10"
                 />
 
@@ -825,9 +835,8 @@ export const SAPConsultingServices = () => {
 
                   {/* Status Indicator */}
                   <div className="flex justify-between items-center mb-6">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/35 text-emerald-300 text-[10px] font-black tracking-wider uppercase">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                      Online Now
+                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white/80 text-[10px] font-black tracking-wider uppercase">
+                      Direct Contact
                     </span>
                     <span className="text-white/35 text-xs font-black select-none">SAP HEAD</span>
                   </div>
@@ -849,10 +858,11 @@ export const SAPConsultingServices = () => {
                     </p>
 
                     <a
-                      href="mailto:venkat@softclinch.com"
+                      href="mailto:venkat@softclinch.com?subject=SAP%20Lead%20Inquiry"
+                      onClick={() => trackCtaClick("Contact SAP Director", "sap_consulting_bottom_director")}
                       className="w-full py-3 bg-white text-brand-navy hover:bg-orange-50 rounded-2xl font-bold text-xs transition-all duration-300 flex items-center justify-center gap-2 border border-white/15"
                     >
-                      Connect Direct <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
+                      Contact SAP Director <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                     </a>
                   </div>
                 </div>

@@ -28,7 +28,7 @@ import {
 const trustMetrics = [
   { value: "10+ Years", label: "Enterprise Engineering Expertise" },
   { value: "150+ Projects", label: "Successfully Delivered" },
-  { value: "99.9% SLA", label: "Enterprise Uptime Reliability" },
+  { value: "SLA-backed", label: "Enterprise Support" },
 ];
 
 const enterpriseChallenges = [
@@ -270,7 +270,7 @@ const businessImpact = [
   { value: "40% Lower TCO", label: "Compared to Multiple SaaS Tools" },
   { value: "10x Scalability", label: "Without Major Re-Architecture" },
   { value: "85%+ Adoption", label: "Improved User Adoption" },
-  { value: "99.9% Uptime", label: "Enterprise Reliability" },
+  { value: "SLA-backed", label: "Enterprise Reliability" },
   { value: "25%+ Revenue Growth", label: "Through Automation & Optimization" },
 ];
 
@@ -360,14 +360,11 @@ export function AIPoweredBusinessSystems() {
               </div>
               
               <h1 className="mt-6 text-3xl sm:text-4xl lg:text-5xl font-display font-black leading-tight text-slate-950 tracking-tight">
-                Enterprise Applications Built for Scale Automation & Growth
+                AI Agent Development & AI Automation for Business
               </h1>
               
               <p className="mt-6 text-lg sm:text-xl leading-relaxed text-slate-600 font-normal">
-                Custom enterprise software, SaaS platforms, cloud-native
-                applications, and AI-powered business systems engineered to
-                streamline operations, improve efficiency, and accelerate
-                digital transformation.
+                SoftClinch is an AI development company in Chennai, building custom AI agents, AI chatbots and AI automation for organizations across India. We design intelligent workflows, autonomous support agents, and predictive business systems for companies seeking to eliminate repetitive manual work, connect disparate enterprise tools, and accelerate operational productivity.
               </p>
               
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-500 font-medium">

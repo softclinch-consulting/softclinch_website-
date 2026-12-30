@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "check:placeholders": "node scripts/check-placeholders.mjs",
+    "prebuild": "node scripts/check-placeholders.mjs",
     "build": "next build",
     "dev": "next dev",
     "start": "next start",

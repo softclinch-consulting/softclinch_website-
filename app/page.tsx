@@ -1,40 +1,33 @@
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { Home } from "@/components/Home";
 import { buildMetadata } from "@/lib/seo";
-import { faqJsonLd, localBusinessJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
+import { homepageFaq } from "@/lib/faqs";
 
-const homeTitle = "SAP Consulting, AMS & Website Development in Chennai | SoftClinch";
+const homeTitle = "SAP Consulting Services & AMS Support | SoftClinch Chennai";
 const homeDescription =
-  "SoftClinch is a Chennai-based SAP consulting and software firm. SAP implementation, SAP AMS support, custom apps, websites and WhatsApp automation for businesses across India.";
+  "SAP consulting services, S/4HANA implementation and SLA-based SAP AMS support from Chennai for companies across India. Book a free SAP assessment.";
 
 export const metadata = buildMetadata({
   title: homeTitle,
   description: homeDescription,
+  ogTitle: homeTitle,
+  ogDescription:
+    "Partner with SoftClinch for SAP S/4HANA implementation, AMS support, workflow automation & enterprise tech in Chennai. Book your consultation.",
+  twitterTitle: homeTitle,
+  twitterDescription:
+    "Enterprise SAP S/4HANA consulting, SLA-driven AMS support & custom software systems in Chennai from SoftClinch.",
   canonicalPath: "/",
+  keywords: [
+    "SAP consulting Chennai",
+    "SAP AMS support Chennai",
+    "S/4HANA implementation",
+    "SAP S/4HANA migration",
+    "custom software development Chennai",
+    "WhatsApp Business API Chennai",
+    "SoftClinch",
+  ],
 });
-
-const homepageFaqs = [
-  {
-    question: "What does SoftClinch do as an enterprise technology company?",
-    answer:
-      "SoftClinch provides SAP consulting, WhatsApp automation, SEO services, AI automation solutions, custom software development, and enterprise digital transformation services.",
-  },
-  {
-    question: "Do you provide SAP consulting and SAP AMS support?",
-    answer:
-      "Yes. We provide SAP AMS support, implementation, migration assistance, and enterprise SAP consulting services.",
-  },
-  {
-    question: "What is Inaiwazhi?",
-    answer:
-      "Inaiwazhi is SoftClinch's enterprise WhatsApp automation platform for scalable customer engagement, campaign automation, CRM integration, AI chatbot workflows, and real-time business communication.",
-  },
-  {
-    question: "How do SEO, GEO, and AEO services help businesses?",
-    answer:
-      "SEO, GEO, and AEO improve business visibility across Google Search, AI search engines, and answer engines to generate traffic and leads.",
-  },
-];
 
 export default function Page() {
   return (
@@ -44,15 +37,16 @@ export default function Page() {
           webpageJsonLd({
             canonicalPath: "/",
             title: homeTitle,
+            description: homeDescription,
           }),
-          localBusinessJsonLd("/"),
           serviceJsonLd({
             canonicalPath: "/",
-            name: "SAP Consulting, Custom Software and Enterprise Automation Services",
-            description:
-              "Custom software development, SAP consulting, WhatsApp Business API automation, AI business systems, SEO, and enterprise digital transformation solutions.",
+            name: "SAP Consulting, AMS Support & Enterprise Software Services",
+            description: homeDescription,
+            serviceType: "SAP S/4HANA Implementation, SAP AMS Support, Custom Software Development, Digital Marketing",
           }),
-          faqJsonLd(homepageFaqs),
+          breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+          faqJsonLd(homepageFaq),
         ]}
       />
       <Home />

@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { Familjen_Grotesk, Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@/components/Analytics";
 import { AppShell } from "@/components/AppShell";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE_NAME, getSiteUrl } from "@/lib/site";
-import { organizationJsonLd, sitewideProfessionalServiceJsonLd, websiteJsonLd } from "@/lib/schema";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/schema";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,11 +14,6 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const familjenGrotesk = Familjen_Grotesk({
-  variable: "--font-familjen-grotesk",
   subsets: ["latin"],
 });
 
@@ -69,29 +64,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} ${familjenGrotesk.variable} antialiased`}>
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-LWBC6JQ9XS"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-LWBC6JQ9XS');
-          `}
-        </Script>
-        <Script id="microsoft-clarity" strategy="afterInteractive">
-          {`
-            (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "sn0ywdf2ed");
-          `}
-        </Script>
-        <SeoJsonLd data={[organizationJsonLd(), websiteJsonLd(), sitewideProfessionalServiceJsonLd()]} />
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <Analytics />
+        <SeoJsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         <AppShell>{children}</AppShell>
       </body>
     </html>

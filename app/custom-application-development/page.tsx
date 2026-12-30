@@ -1,10 +1,11 @@
+import { getSiteUrl } from "@/lib/site";
 import { CustomDevelopment } from "@/components/CustomDevelopment";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
+import { RelatedReading } from "@/components/RelatedReading";
 import { buildMetadata } from "@/lib/seo";
 import {
   breadcrumbJsonLd,
   faqJsonLd,
-  professionalServiceJsonLd,
   serviceJsonLd,
   webpageJsonLd,
 } from "@/lib/schema";
@@ -13,12 +14,12 @@ import { customDevelopmentFaq } from "@/lib/faqs";
 // Primary Canonical Path & Slug
 const canonicalPath = "/custom-application-development/";
 
-// High-Intent Search Query Meta Title (High-CTR Commercial Intent)
-const title = "Custom Software & App Development in Tamil Nadu | SoftClinch";
+// High-Intent Search Query Meta Title (≤60 chars)
+const title = "Custom Software & App Development in Chennai | SoftClinch";
 
-// High-Intent Search Query Meta Description (High CTR & Action Oriented)
+// High-Intent Search Query Meta Description (≤155 chars)
 const description =
-  "Build custom business software, ERP, CRM & mobile apps tailored to your workflows. Eliminate manual spreadsheets. Get your free discovery consultation today!";
+  "Custom software development company in India, based in Chennai: web apps, mobile apps, customer portals and internal tools built around how your business works.";
 
 // High-Intent Search Query Clusters (Commercial, Transactional & Local Tamil Nadu Intent for Maximum Clicks)
 const highIntentKeywords = [
@@ -70,6 +71,12 @@ const highIntentKeywords = [
 export const metadata = buildMetadata({
   title,
   description,
+  ogTitle: "Custom Web & Mobile Application Engineering in Chennai",
+  ogDescription:
+    "Engineer robust enterprise applications, SaaS platforms and modern APIs tailored to your business operations. Start your project with SoftClinch.",
+  twitterTitle: title,
+  twitterDescription:
+    "Build bespoke business software, SaaS platforms & mobile apps in Chennai with SoftClinch.",
   keywords: highIntentKeywords,
   canonicalPath,
 });
@@ -84,7 +91,7 @@ export default function CustomDevelopmentPage() {
             title,
             description,
             keywords: highIntentKeywords,
-            image: "https://softclinch.com/custom_app_dev_hero.png",
+            image: `${getSiteUrl()}/custom_app_dev_hero.webp`,
           }),
           serviceJsonLd({
             canonicalPath,
@@ -111,7 +118,7 @@ export default function CustomDevelopmentPage() {
               priceCurrency: "INR",
               description: "Free custom software consultation and requirement analysis",
               availability: "https://schema.org/InStock",
-              url: `https://softclinch.com${canonicalPath}`,
+              url: `${getSiteUrl()}${canonicalPath}`,
             },
             hasOfferCatalog: {
               "@type": "OfferCatalog",
@@ -210,25 +217,6 @@ export default function CustomDevelopmentPage() {
               ],
             },
           }),
-          professionalServiceJsonLd({
-            canonicalPath,
-            name: "SoftClinch - Custom Application Development Company",
-            description:
-              "Bespoke software and custom application development company serving businesses in Chennai, Coimbatore, Madurai, Salem, Hosur, and across Tamil Nadu.",
-            priceRange: "₹₹",
-            areaServed: [
-              "Tamil Nadu",
-              "Chennai",
-              "Coimbatore",
-              "Madurai",
-              "Salem",
-              "Tiruppur",
-              "Erode",
-              "Hosur",
-              "Vellore",
-              "Tiruchirappalli",
-            ],
-          }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
             { name: "Services", path: "/services/" },
@@ -238,6 +226,13 @@ export default function CustomDevelopmentPage() {
         ]}
       />
       <CustomDevelopment />
+      <RelatedReading
+        slugs={[
+          "off-the-shelf-software-vs-custom-applications-2026",
+          "switching-to-ai-powered-custom-applications-2026",
+          "seo-vs-geo-vs-aeo-traffic-2026",
+        ]}
+      />
     </>
   );
 }

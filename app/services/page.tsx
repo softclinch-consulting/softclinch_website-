@@ -1,17 +1,32 @@
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import { Services } from "@/components/Services";
 import { buildMetadata } from "@/lib/seo";
+import { FaqSection } from "@/components/FaqSection";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webpageJsonLd } from "@/lib/schema";
 import { SITE_NAME } from "@/lib/site";
 
-const title = "Enterprise Technology & Software Services | SoftClinch";
+const title = "IT Services Company in Chennai: SAP, Software, AI | SoftClinch";
 const description =
-  "Explore our end-to-end technology services: SAP consulting, bespoke software development, WhatsApp automation & performance marketing. Book a free consultation.";
+  "IT services company in Chennai: SAP consulting and AMS, custom software, AI automation, websites and digital marketing for growing businesses across India.";
 
 export const metadata = buildMetadata({
   title,
   description,
+  ogTitle: "Full-Suite Enterprise IT & SAP Services | SoftClinch Chennai",
+  ogDescription:
+    "Discover SoftClinch's integrated enterprise services: SAP implementations, custom software development, WhatsApp automation & performance SEO.",
+  twitterTitle: title,
+  twitterDescription:
+    "End-to-end enterprise IT: SAP consulting, custom software, WhatsApp automation & digital marketing in Chennai.",
   canonicalPath: "/services",
+  keywords: [
+    "IT services Chennai",
+    "SAP services Chennai",
+    "SAP consulting and AMS",
+    "custom software development",
+    "WhatsApp automation",
+    "digital marketing Chennai",
+  ],
 });
 
 const servicesFaq = [
@@ -61,6 +76,7 @@ export default function ServicesPage() {
         ]}
       />
       <Services />
+      <FaqSection title="Frequently Asked Questions" items={servicesFaq} />
     </>
   );
 }
