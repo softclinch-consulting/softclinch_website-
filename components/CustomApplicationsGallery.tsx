@@ -8,6 +8,7 @@ import { LiveSitePreview } from "@/components/LiveSitePreview";
 import { AnimatedGalleryImage } from "@/components/AnimatedGalleryImage";
 
 type Application = {
+  id: string;
   number: string;
   name: string;
   category: string;
@@ -20,37 +21,41 @@ type Application = {
 
 const applications: Application[] = [
   {
+    id: "sap-support-desk",
     number: "01",
-    name: "SAP AMS Desk",
+    name: "SAP support help desk",
     category: "SAP SUPPORT PLATFORM",
-    description: "A focused SAP help desk for incident intake, consultant workflows, service levels and a searchable knowledge base.",
+    description: "A support portal for SAP incidents, consultant workflows and service levels, with customer access, SLA alerts, engineer workload views and a searchable knowledge base.",
     image: "/sap_consulting_hero_v2.webp",
     alt: "SAP support project visual",
     previewUrl: "https://softclinch-consulting.github.io/sap-/",
   },
   {
+    id: "inaiwazhi",
     number: "02",
     name: "Inaiwazhi",
     category: "WHATSAPP BUSINESS SAAS",
-    description: "A shared customer conversation workspace with team inbox, automation and campaign tools.",
+    description: "A WhatsApp Business API platform with a shared inbox, approved-template campaigns, chatbot and workflow automation, contact management and message reports.",
     image: "/project-covers/inaiwazhi-dashboard.png",
     alt: "Inaiwazhi dashboard showing message, delivery, engagement and contact metrics",
     panImage: true,
   },
   {
+    id: "electrical-ordering",
     number: "03",
-    name: "ELECTRIC",
+    name: "B2B electrical ordering platform",
     category: "B2B ELECTRICAL COMMERCE",
-    description: "A connected ordering and operations platform for electrical supply customers, sales teams and administrators.",
+    description: "An ordering and operations platform connecting electrical suppliers, customers and admins, from bulk quotations and stock checks through fulfilment and delivery.",
     image: "/project-covers/electric-b2b.svg",
     alt: "Custom electrical B2B ordering and operations dashboard illustration",
     previewUrl: "https://softclinch-consulting.github.io/ELECTRIC/",
   },
   {
+    id: "tyre-workshop",
     number: "04",
-    name: "Tire Tread",
+    name: "Tyre workshop management system",
     category: "TYRE WORKSHOP OPERATIONS",
-    description: "A digital workflow for tyre intake, workshop production, gate checks and management visibility.",
+    description: "A tyre-tracking workflow from pickup to production, with gate-count checks, mismatch investigation, quality checks and SAP synchronization.",
     image: "/project-covers/tvs-tread.svg",
     alt: "TVS Tread tyre workshop workflow and casing traceability dashboard illustration",
     previewUrl: "https://softclinch-consulting.github.io/tvs-2-/",
@@ -60,7 +65,7 @@ const applications: Application[] = [
 export function CustomApplicationsGallery() {
   return (
     <section id="custom-applications" aria-labelledby="custom-applications-title" className="bg-[#F1F3F8] text-[#0B1220]">
-      <div className="mx-auto max-w-[1440px] px-[5.25vw] pt-20 pb-24 sm:pt-24 sm:pb-28 lg:pt-28 lg:pb-36">
+      <div className="mx-auto max-w-[1440px] px-[5.25vw] pt-20 pb-12 sm:pt-24 sm:pb-14 lg:pt-28 lg:pb-16">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -85,6 +90,7 @@ export function CustomApplicationsGallery() {
           {applications.map((application, index) => (
             <motion.article
               key={application.number}
+              id={`${application.id}-gallery`}
               initial={{ opacity: 0, y: 38, rotateX: index % 2 === 0 ? 4 : -4 }}
               whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
               viewport={{ once: false, amount: 0.15 }}

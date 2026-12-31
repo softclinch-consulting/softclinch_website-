@@ -8,6 +8,7 @@ import { LiveSitePreview } from "@/components/LiveSitePreview";
 import { AnimatedGalleryImage } from "@/components/AnimatedGalleryImage";
 
 type Project = {
+  id: string;
   number: string;
   name: string;
   category: string;
@@ -20,55 +21,61 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: "menswear-store",
     number: "01",
-    name: "Fashion Commerce Experience",
+    name: "Menswear ecommerce store",
     category: "DIGITAL COMMERCE  •  FASHION",
-    description: "A premium menswear storefront with product discovery, cart, checkout and order tools in one experience.",
+    description: "An online store for premium menswear, with a visual outfit-led homepage, collection browsing, shopping cart, online checkout and order tools.",
     image: "/project-covers/fashion-commerce-hero.png",
     alt: "ABYRO fashion storefront hero with a floating outfit and featured shirt",
     panImage: true,
   },
   {
+    id: "grocery-store",
     number: "02",
-    name: "Grocery Commerce Platform",
+    name: "Online grocery store",
     category: "DIGITAL COMMERCE  •  GROCERY",
-    description: "An online grocery experience for browsing fresh products, comparing deals and following delivery orders.",
+    description: "A grocery ecommerce site for browsing fresh products, comparing deals, viewing delivery information and tracking orders.",
     image: "/project-covers/grocery-commerce-hero.png",
     alt: "FreshCart grocery storefront with fresh produce, delivery details and shopping navigation",
     panImage: true,
   },
   {
+    id: "home-care-store",
     number: "03",
-    name: "Home Care Commerce",
+    name: "Home care ecommerce store",
     category: "DIGITAL COMMERCE  •  HOME CARE",
-    description: "A product-led storefront that brings home care products, practical guidance and customer support together.",
+    description: "An online home care store pairing product-led visuals with practical shopping guidance and customer support.",
     image: "/project-covers/home-care-commerce-hero.png",
     alt: "VANTA clean-care storefront featuring a toilet cleaner bottle with splashing water",
     panImage: true,
   },
   {
+    id: "used-oil-recycling",
     number: "04",
-    name: "Chemical Industry",
+    name: "Used oil recycling company website",
     category: "INDUSTRIAL WASTE  •  USED OIL RECYCLING",
-    description: "A digital presence for TNPCB-authorized used oil recycling and industrial waste collection services.",
+    description: "A website for a TNPCB-authorized used oil recycler, explaining collection services, compliance, service areas and how to request a pickup.",
     image: "/project-covers/greenway-used-oil.jpg",
     alt: "Used oil drums featured on the Green Way Industries website",
     previewUrl: "https://softclinch-consulting.github.io/greenway/",
   },
   {
+    id: "car-key-service",
     number: "05",
-    name: "Keys Shop",
+    name: "Car key service website in Chennai",
     category: "AUTOMOTIVE SERVICES  •  CAR KEY PROGRAMMING",
-    description: "A car key service website for key duplication, smart key programming and specialist locksmith support in Chennai.",
+    description: "A Nungambakkam locksmith website that helps visitors identify keys, check turnaround times and request a quote by WhatsApp.",
     image: "/project-covers/ssk-car-keys.jpg",
     alt: "Car key programming equipment and vehicle keys at SSK Keys Shop",
     previewUrl: "https://softclinch-consulting.github.io/ssk-car-key-/",
   },
   {
+    id: "architectural-lighting",
     number: "06",
-    name: "LED WORLD",
+    name: "Architectural lighting website",
     category: "ARCHITECTURAL LIGHTING  •  DIGITAL EXPERIENCE",
-    description: "A premium architectural lighting experience showcasing LED systems through illuminated interior spaces.",
+    description: "A showcase for architectural LED lighting, with room inspiration, a 3D visualizer, product specifications and quote requests.",
     image: "/project-covers/ledsworld-lighting.jpg",
     alt: "Modern villa interior with architectural LED lighting by LED WORLD",
     previewUrl: "https://softclinch-consulting.github.io/ledsworld/",
@@ -147,6 +154,7 @@ export function ProjectsGallery() {
             return (
               <motion.article
                 key={project.number}
+                id={`${project.id}-gallery`}
                 initial={{ opacity: 0, y: 28 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.15 }}
